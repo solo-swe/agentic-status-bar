@@ -369,8 +369,9 @@
       },
       {
         "id": "Proposals review",
-        "state": "planned",
-        "goal": "Review and decide the agent providers (T-115) and focus targets (T-116) proposals; explain why updates are off in local builds (T-177)"
+        "state": "active",
+        "goal": "Review and decide the agent providers (T-115) and focus targets (T-116) proposals; explain why updates are off in local builds (T-177)",
+        "start": "2026-11-14T14:45:43Z"
       }
     ],
     "releases": [
