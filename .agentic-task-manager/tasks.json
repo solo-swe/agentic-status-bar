@@ -366,6 +366,11 @@
             "T-175"
           ]
         }
+      },
+      {
+        "id": "Proposals review",
+        "state": "planned",
+        "goal": "Review and decide the agent providers (T-115) and focus targets (T-116) proposals; explain why updates are off in local builds (T-177)"
       }
     ],
     "releases": [
@@ -5838,9 +5843,9 @@
         "doc/design/agent-providers.md"
       ],
       "created_at": "2026-10-27T06:37:58Z",
-      "updated_at": "2026-11-01T09:23:26Z",
+      "updated_at": "2026-11-14T14:31:57Z",
       "created_by": "Hakan Serce",
-      "updated_by": "claude:6baf63b2",
+      "updated_by": "claude:d7ddfe3a",
       "started_at": "2026-10-27T06:52:29Z",
       "started_by": "claude:c631bc24",
       "commit": "f853cf5f53a4f6ccef5cf5252464efbe7af27a34",
@@ -5863,11 +5868,16 @@
           "sprint": "Animated Companion",
           "from": "2026-10-31T09:14:25Z",
           "to": "2026-11-01T09:23:26Z"
+        },
+        {
+          "sprint": "Proposals review",
+          "from": "2026-11-14T14:31:57Z"
         }
       ],
       "components": [
         "docs"
-      ]
+      ],
+      "sprint": "Proposals review"
     },
     {
       "id": "T-116",
@@ -5886,9 +5896,9 @@
         "doc/design/focus-targets.md"
       ],
       "created_at": "2026-10-27T06:37:58Z",
-      "updated_at": "2026-11-01T09:23:26Z",
+      "updated_at": "2026-11-14T14:31:57Z",
       "created_by": "Hakan Serce",
-      "updated_by": "claude:6baf63b2",
+      "updated_by": "claude:d7ddfe3a",
       "started_at": "2026-10-27T06:52:30Z",
       "started_by": "claude:c631bc24",
       "commit": "9c6464b870729ec1db880cf09c9c6dcdd03e8188",
@@ -5911,11 +5921,16 @@
           "sprint": "Animated Companion",
           "from": "2026-10-31T09:14:25Z",
           "to": "2026-11-01T09:23:26Z"
+        },
+        {
+          "sprint": "Proposals review",
+          "from": "2026-11-14T14:31:57Z"
         }
       ],
       "components": [
         "docs"
-      ]
+      ],
+      "sprint": "Proposals review"
     },
     {
       "id": "T-117",
@@ -9140,9 +9155,16 @@
         "App/Tests"
       ],
       "created_at": "2026-11-14T14:24:07Z",
-      "updated_at": "2026-11-14T14:24:07Z",
+      "updated_at": "2026-11-14T14:31:57Z",
       "created_by": "Hakan Serce",
-      "updated_by": "Hakan Serce"
+      "updated_by": "claude:d7ddfe3a",
+      "sprint_history": [
+        {
+          "sprint": "Proposals review",
+          "from": "2026-11-14T14:31:57Z"
+        }
+      ],
+      "sprint": "Proposals review"
     }
   ]
 }
