@@ -4,7 +4,6 @@
     "id": "fbc92785",
     "created": "2026-10-25",
     "description": "macOS menu-bar app that shows in one item whether any running Claude Code agent needs attention (waiting, idle, busy), driven by Claude Code hooks plus reconciliation checks; ships with the asb CLI. Source: doc/PRD.md",
-    "next_id": 179,
     "workflow": {
       "type": "direct"
     },
@@ -17,12 +16,12 @@
         "end": "2026-10-25T07:00:40Z",
         "report": {
           "done": [
-            "T-001",
-            "T-002",
-            "T-003",
-            "T-004",
-            "T-005",
-            "T-006"
+            "fffdcb43-f182-8837-8162-ecb6944dfe5b",
+            "a5d07815-08e6-8c2d-b5af-9a8132806159",
+            "4e464bd2-b815-8755-beef-fc7214c752d1",
+            "209cba29-8d06-8ceb-a0f7-06e7f1640491",
+            "7862e75e-22b3-890f-9b41-27d5a7dfb966",
+            "dc373d27-137a-8f44-90c1-001aa257a818"
           ],
           "carried": []
         }
@@ -34,13 +33,13 @@
         "end": "2026-10-25T07:10:57Z",
         "report": {
           "done": [
-            "T-007",
-            "T-008",
-            "T-009",
-            "T-010",
-            "T-011",
-            "T-012",
-            "T-013"
+            "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a",
+            "e46fda84-c6ef-84de-b258-949e8c7c8c71",
+            "a892f2ca-ab6f-87ff-a376-e1605b5298b5",
+            "2d0d5099-5363-8f12-8308-7b2c304636f2",
+            "eb9e429b-c3b8-8c7d-afe1-2d4625184c46",
+            "1c87d351-07d0-8a83-96c0-d875e6399de7",
+            "59bd085f-59b3-878f-b7b1-34b1c8a2fcb2"
           ],
           "carried": []
         }
@@ -52,12 +51,12 @@
         "end": "2026-10-25T07:17:53Z",
         "report": {
           "done": [
-            "T-014",
-            "T-015",
-            "T-016",
-            "T-017",
-            "T-018",
-            "T-019"
+            "8684f45b-a11a-8482-bdf5-71d456fc7820",
+            "8ee853dd-2c61-81ce-a17c-f3d25d5a84db",
+            "656bfb50-d500-8e65-b4e8-0a35ffc38f06",
+            "ab99ce6b-4ecc-8bdf-9525-907ef9d20141",
+            "a6b7d8ed-196a-89fb-9587-5b02e001e8fc",
+            "7187c09f-983c-8a26-bfae-0f2d6ef4944a"
           ],
           "carried": []
         }
@@ -69,12 +68,12 @@
         "end": "2026-10-25T07:26:28Z",
         "report": {
           "done": [
-            "T-020",
-            "T-021",
-            "T-022",
-            "T-023",
-            "T-024",
-            "T-025"
+            "5e5507ee-396b-8352-a651-76f2f31a698d",
+            "924101fa-4e36-8542-b8fd-4ccd34550e64",
+            "963432b2-0ce0-8e7e-8a4d-71744f6b1229",
+            "e18d1e05-c678-8b53-aa3a-51b727c47f6f",
+            "074d249a-2c07-897d-a51e-af3d69d8fe81",
+            "d32e8cfc-001e-86c2-82e5-ba6569f4c436"
           ],
           "carried": []
         }
@@ -86,16 +85,16 @@
         "end": "2026-10-25T20:43:30Z",
         "report": {
           "done": [
-            "T-026",
-            "T-027",
-            "T-028",
-            "T-029",
-            "T-030",
-            "T-031",
-            "T-032",
-            "T-039",
-            "T-040",
-            "T-041"
+            "ae5577f7-ec53-8b8e-a1f3-26342f65d3e3",
+            "d281f554-6f92-8d12-bc39-772306e0f2cb",
+            "7f9ac2a1-064e-8f07-8a4d-0edac1f9663a",
+            "c9f83cfe-3729-80b1-8bd4-bb908635ba4f",
+            "424aebb1-4f91-8e26-9937-2b954e04513c",
+            "50d43212-7043-818c-ae45-263f110713f7",
+            "44e2bed4-e022-8e95-860f-60cf46977a94",
+            "60ca7c34-c1f4-837b-bbbd-a93f0115a8ec",
+            "481b5ac1-d61f-8398-a0fa-d0758ec36b5e",
+            "5d83d354-dc4f-87d6-80f1-df846edb444c"
           ],
           "carried": []
         }
@@ -107,19 +106,19 @@
         "end": "2026-10-25T23:43:17Z",
         "report": {
           "done": [
-            "T-033",
-            "T-034",
-            "T-035",
-            "T-036",
-            "T-037",
-            "T-038",
-            "T-042",
-            "T-043",
-            "T-044",
-            "T-045",
-            "T-046",
-            "T-047",
-            "T-048"
+            "59493ce4-674f-8465-aa77-fe9c8e3c1b0e",
+            "8be49aaa-e01f-8acb-94d9-47637e86da97",
+            "63e3376a-c71f-80cf-96ea-1283c833a8d7",
+            "c977bcb3-ba13-87a3-a748-de6d6779b30f",
+            "b49124c4-3704-88d4-84e6-08199e2d6a29",
+            "a2db87ad-dad6-83e7-844b-706da6600abc",
+            "f7fa75bb-40e4-8fa2-8a62-b87a1473d695",
+            "dc2a7d68-c0b2-8eda-94f4-504f252cd906",
+            "4e321a04-cb8a-8a1f-ae1e-3dec66c83b1d",
+            "15def966-7f87-83ca-9255-4f2dde223a1e",
+            "8635cb34-e960-807c-aa0d-b7ad61a28380",
+            "634289c1-0854-8870-b485-56f7a49857e5",
+            "8a86557d-c637-8d7a-8dc7-11f147684081"
           ],
           "carried": []
         }
@@ -130,79 +129,79 @@
         "end": "2026-11-01T09:24:26Z",
         "report": {
           "done": [
-            "T-049",
-            "T-050",
-            "T-051",
-            "T-052",
-            "T-053",
-            "T-054",
-            "T-055",
-            "T-056",
-            "T-057",
-            "T-058",
-            "T-059",
-            "T-060",
-            "T-061",
-            "T-062",
-            "T-063",
-            "T-064",
-            "T-065",
-            "T-066",
-            "T-067",
-            "T-068",
-            "T-069",
-            "T-070",
-            "T-071",
-            "T-072",
-            "T-073",
-            "T-074",
-            "T-075",
-            "T-076",
-            "T-077",
-            "T-078",
-            "T-079",
-            "T-080",
-            "T-081",
-            "T-082",
-            "T-083",
-            "T-084",
-            "T-085",
-            "T-086",
-            "T-087",
-            "T-088",
-            "T-089",
-            "T-090",
-            "T-091",
-            "T-092",
-            "T-093",
-            "T-094",
-            "T-095",
-            "T-096",
-            "T-097",
-            "T-098",
-            "T-099",
-            "T-100",
-            "T-101",
-            "T-102",
-            "T-103",
-            "T-104",
-            "T-105",
-            "T-106",
-            "T-107",
-            "T-108",
-            "T-109",
-            "T-110",
-            "T-111",
-            "T-112",
-            "T-113",
-            "T-114",
-            "T-117",
-            "T-118",
-            "T-121",
-            "T-122",
-            "T-123",
-            "T-124",
-            "T-125"
+            "39c63c95-32e5-8193-a64b-4a3f9bcbd145",
+            "e9eb49bd-e977-8ae6-94a1-1d9631076826",
+            "a181b228-bc53-8a33-83cb-a865cff60af5",
+            "205db1ce-5337-8147-ae9c-08626c4fb960",
+            "f71e6894-00ff-8979-96b6-545d9f2833e1",
+            "b8ad5aae-2ded-8d70-9dbf-120c632ebab3",
+            "5596c34e-aa62-888b-8506-dea363a2e514",
+            "67354fef-6bcf-86ca-be2f-6eddea30b530",
+            "46920d03-dce0-8018-8c9d-15660e2bbc93",
+            "dcf13e69-d1c0-8b78-9d0a-295e7caeca23",
+            "cc3bb31f-3351-8c0d-bd6b-b02c23c47ada",
+            "1478362d-1b2b-8e4e-862c-317ef98b41ea",
+            "8c5e2bf5-6d66-8eb6-be8a-b41351a5b4f8",
+            "d66ab171-b4ce-8177-ab81-5328dbb9add3",
+            "c00dd7dc-8c18-8d36-8b94-59a73a7913f9",
+            "20cda0ab-4f4c-80ce-8743-f0707459d9fe",
+            "0d1b1083-9845-8c30-8dc2-a05e67dec5f0",
+            "512ab331-d2fb-8161-9e85-222179ea31d0",
+            "9542e734-31e1-8fa7-b901-d0cdb120ad8f",
+            "4828b781-5c80-8182-8121-882e13d2de71",
+            "8177f81d-a786-8655-bbfd-6bacb16caf6d",
+            "bf7147b9-667a-8b41-9941-4327943c877c",
+            "7fa2332b-62a3-8375-b381-c043017b2c63",
+            "2e6126c9-f7b4-8a9d-94f8-aa57a0d71e73",
+            "d1e104f5-d967-8030-a1fd-48a321fcff37",
+            "fb8009e1-0734-8100-8a4e-a0a26d27fd52",
+            "e90d9d73-79a2-8fa6-838c-552c3e1dd57f",
+            "45775a89-266b-8050-a872-c394d346d069",
+            "3cff1388-3716-899c-87c6-3405a0563cab",
+            "7ab63922-f1f1-8ad3-8f5b-8d4b02506760",
+            "27435fb1-3415-81d2-99a6-38b40bcd2f55",
+            "ec68d46e-022e-8df1-b83a-acebc3fe4d33",
+            "ccba4905-4002-8c1d-9f55-728e91299bd9",
+            "5bf0cd57-e3af-85b5-a5ab-d3e808520e8c",
+            "ade45182-f3f2-8f0a-b755-4741bb19502d",
+            "c1c51eda-f847-851a-b1df-cb22889c3ad6",
+            "ff19ae84-18b5-85f0-ba82-0ba08405a243",
+            "91c21548-f1ae-89d5-ae12-09741bc9af19",
+            "2d0214c4-0c1f-8ce2-a747-e26b807bb21c",
+            "f9d2e69c-e4dd-8140-9786-eaa2998e1796",
+            "f081d8fb-6431-82dc-a74c-92b3aca49c7d",
+            "0a29c2e0-5151-83df-bc3c-a836d175a80e",
+            "7cd35059-8947-8dba-8433-edc225c1b4d1",
+            "da0e379e-2d60-8202-a5a5-542a59122838",
+            "a8d12e5d-91ec-8967-98b9-526d92e2e28c",
+            "fa67197c-1837-8720-8d1c-17ecc28b6cf1",
+            "b90f45c7-4a95-8482-bffd-8e572d28d25a",
+            "94af7a58-5e0e-862b-b892-f44d0f37e574",
+            "f39e3908-3d59-85d9-a531-e709044b9a75",
+            "6eb593ed-4f99-82b6-a38f-ab8279aca259",
+            "8b71e857-e33b-8339-b03d-b600544d1560",
+            "5cca8a7f-cc02-8a25-b16b-0100f4d98c2b",
+            "d056366c-7780-8ff2-8248-fb8cb7f81fa1",
+            "254a376b-3758-8d1c-a2e5-598c91ab972e",
+            "9e235b1d-5d77-8234-8643-a9e883a71c31",
+            "598bd032-c001-8578-b402-2fca735b33b4",
+            "e57fd0f4-94b9-8229-b019-a5973f0cce3f",
+            "70ac7435-7da6-8d94-af09-b4d98bbb1dbe",
+            "0cc850ad-122c-832d-a844-3bd580a92909",
+            "9367a333-e6f7-8064-ba0f-aa6106e5aec5",
+            "85b6aa84-4dfa-8bc5-83d8-0b021d899731",
+            "11d6de66-dcca-84a8-befb-3825a423de69",
+            "ca5b263a-adbb-8a7e-87f0-3d92a0331a47",
+            "e5a6caa3-ec4d-8deb-a512-976ca00acbd4",
+            "08051049-aff1-8485-bbee-60f0cd2af30d",
+            "7b727371-7967-8cf1-9ec0-b7d4d26fe1b9",
+            "320398fe-6b21-8d25-9f89-74226fda5032",
+            "ad544bd2-0756-851e-a1a7-b7a58fda9464",
+            "489e5d41-308a-87ba-ae48-f98efc0ab954",
+            "f36f5c56-0924-8f98-97fa-463bba7bd48d",
+            "7b4dcf4f-b0dd-823a-bf4c-24b1f8763dcf",
+            "513807d5-d493-8f4a-a1f8-13a8e4f27d23",
+            "ae015c80-b4a1-898f-ac3a-674e2cf91e05"
           ],
           "carried": [],
           "added": []
@@ -224,20 +223,20 @@
         "end": "2026-11-01T09:24:28Z",
         "report": {
           "done": [
-            "T-126",
-            "T-127",
-            "T-128",
-            "T-129",
-            "T-130",
-            "T-131",
-            "T-132",
-            "T-133",
-            "T-134",
-            "T-135",
-            "T-136",
-            "T-137",
-            "T-138",
-            "T-139"
+            "bf1c2036-e159-890d-900e-35356753c466",
+            "c25617a0-2086-8503-a77a-3ae477004baf",
+            "c5d8499f-87a5-8a61-9302-c484525ed610",
+            "829e147f-3915-884a-8efa-33709ea024d9",
+            "4bc3eae2-d9b7-8922-9997-db013974e6dc",
+            "80286776-af57-8e59-813b-8ae1084ddfa6",
+            "13af3ae0-448d-8130-b3d4-ac0e6172c723",
+            "52eae135-933c-8898-996e-29bc88b0e79b",
+            "01e05e07-284d-8339-b799-18c8cfa2c131",
+            "09771823-da4d-8685-8777-6f084e4e7d77",
+            "53ac9de1-bd57-80b4-b0e9-9534f9cce4ce",
+            "a645caba-7a6e-82ee-96ea-13208060ee6a",
+            "59615eda-add4-86fe-9231-bab2ae713a2e",
+            "8f067cac-a042-8e7d-8de9-31a79ced5626"
           ],
           "carried": [],
           "added": []
@@ -252,10 +251,10 @@
         "end": "2026-11-01T10:14:04Z",
         "report": {
           "done": [
-            "T-119",
-            "T-120",
-            "T-140",
-            "T-141"
+            "95c002ba-a2dd-82f8-b4fc-c75be383bc14",
+            "fa0fb963-becf-8eeb-84d6-9f0f4d292a84",
+            "1a327e94-f5b3-8554-b818-521a45af1742",
+            "64e9709b-4ff3-8623-b43b-23ef3b661dc2"
           ],
           "carried": [],
           "added": [
@@ -282,26 +281,26 @@
         "end": "2026-11-02T05:35:39Z",
         "report": {
           "done": [
-            "T-142",
-            "T-143",
-            "T-144",
-            "T-145",
-            "T-146",
-            "T-147",
-            "T-148",
-            "T-149",
-            "T-152",
-            "T-153",
-            "T-154",
-            "T-156",
-            "T-157",
-            "T-158",
-            "T-159",
-            "T-160",
-            "T-161",
-            "T-162",
-            "T-163",
-            "T-164"
+            "de74aba4-4192-846b-8591-d412ec2b05d8",
+            "840a1c7a-dc23-8187-a04a-d6421b0701b3",
+            "fae99703-df6f-8530-8525-55552ca08370",
+            "ceb223eb-c9d7-87f9-acac-58b46b53910e",
+            "daaf6b25-59da-87c6-9f24-1c7b0a6e04dd",
+            "325063af-c04f-8df8-86d1-d78d525e6092",
+            "7a168bbf-259f-8e61-a756-76757ec89508",
+            "3d4c2286-636c-8b10-9351-574a71f27936",
+            "03049e66-de12-832f-ac2c-7f70e5751a0d",
+            "278a60f1-688d-8c3d-9460-be06afbe9dc1",
+            "45372dc3-88fe-8750-b4b1-1958715025ec",
+            "b38c65c6-881d-82d5-97fe-17502f222016",
+            "f403762d-0103-808e-8e91-cf25798553d0",
+            "ceb08f72-0acd-83ee-b69c-f641e5e3f894",
+            "264c326d-4945-8e64-8d2b-c64835952cdf",
+            "2f63cb75-0f5c-8a2a-a2d0-1b6818ab6557",
+            "ee2c8ce4-8301-8374-9c6e-237dd6f7444d",
+            "68196538-e721-84b4-a348-cb02b2ac43d5",
+            "9c735660-3e64-8469-a694-a69278d8d5a4",
+            "bc63e4e5-b771-8057-93d3-37665f3de6a4"
           ],
           "carried": [],
           "added": [
@@ -330,10 +329,10 @@
         "end": "2026-11-13T14:14:05Z",
         "report": {
           "done": [
-            "T-150",
-            "T-155",
-            "T-167",
-            "T-168"
+            "10a419c2-f2c6-81e7-9ea2-c156955d7c92",
+            "cb12ea11-ad3b-80aa-b98a-8e21c727ddc4",
+            "e8402f4d-3dec-8ab9-8141-5b0384507788",
+            "7e1496a4-950c-8f0a-8754-a66da2e25eda"
           ],
           "carried": [],
           "added": []
@@ -347,14 +346,14 @@
         "end": "2026-11-14T13:49:41Z",
         "report": {
           "done": [
-            "T-151",
-            "T-169",
-            "T-170",
-            "T-171",
-            "T-172",
-            "T-173",
-            "T-174",
-            "T-175"
+            "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4",
+            "7640e6e3-2d71-874b-8d5a-0ceed7fbcc7b",
+            "584aef53-0e05-8780-9f4c-6456850d30c0",
+            "0ad66f72-3f3f-8de7-a3dd-21c333a55fda",
+            "0748a719-6c84-8773-b1ec-402d78be57c8",
+            "381d44e7-eca4-8af5-bc3a-5145d7335062",
+            "492c4cf3-68e4-83ca-b6dd-98fc07729f45",
+            "e305dfaa-5ef4-8e42-84e3-65bb226e5d41"
           ],
           "carried": [],
           "added": [
@@ -459,11 +458,19 @@
           "doc/guides/swift.md"
         ]
       }
-    ]
+    ],
+    "key": "ASB",
+    "format": 2,
+    "key_history": [
+      "T"
+    ],
+    "next_number": 179
   },
   "tasks": [
     {
-      "id": "T-001",
+      "id": "fffdcb43-f182-8837-8162-ecb6944dfe5b",
+      "number": 1,
+      "key_final": true,
       "name": "Scaffold repo layout, LICENSE and .gitignore",
       "type": "infra",
       "description": "Create the repo layout from `doc/PRD.md` 'Repo layout'.\n\n## Details\n- Directories: `.claude-plugin/`, `hooks/`, `swiftbar/`, `lib/`, `tests/`, `tests/fixtures/`.\n- Add an MIT `LICENSE` (copyright holder: the repo owner, year 2026) and a `.gitignore` that ignores `.DS_Store`, `tests/tmp/` and `*.log`.\n- Add a placeholder `.gitkeep` where a directory would otherwise be empty.\n- Do not create any scripts yet.\n",
@@ -510,7 +517,9 @@
       ]
     },
     {
-      "id": "T-002",
+      "id": "a5d07815-08e6-8c2d-b5af-9a8132806159",
+      "number": 2,
+      "key_final": true,
       "name": "Set up bats test harness",
       "type": "infra",
       "description": "Add `tests/run.sh` that runs all `tests/*.bats` with bats-core (print an install hint and exit 1 if `bats` is not on `PATH`).\n\n## Details\n- Add `tests/test_helper.bash` that, per test, creates a temp dir under `tests/tmp/` and exports `HOME`, `CLAUDE_AGENTS_STATE_DIR` (state files), `CLAUDE_AGENTS_CONFIG` (config file path) and `CLAUDE_AGENTS_REGISTRY_DIR` (stand-in for `~/.claude/sessions`) into it, and removes it in teardown.\n- Include a helper to put a fake-command dir first on `PATH` so tests can stub `ps`, `herdr` and `open`.\n- Add one smoke test (`tests/smoke.bats`) proving the helper works.\n",
@@ -520,7 +529,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-001"
+        "fffdcb43-f182-8837-8162-ecb6944dfe5b"
       ],
       "files": [
         "tests/run.sh",
@@ -555,7 +564,9 @@
       ]
     },
     {
-      "id": "T-003",
+      "id": "4e464bd2-b815-8755-beef-fc7214c752d1",
+      "number": 3,
+      "key_final": true,
       "name": "Capture real hook payloads and environment (spike)",
       "type": "infra",
       "description": "Register a temporary capture hook to record real hook payloads and environment, then remove it.\n\n## Capture hook\nRegister it in project-local `.claude/settings.local.json` (not committed). It appends stdin plus selected env vars (`CLAUDE_CODE_ENTRYPOINT`, `HERDR_PANE_ID`, `__CFBundleIdentifier`, `TERM_PROGRAM`, `PPID`) to a scratch file for:\n- `SessionStart`\n- `UserPromptSubmit`\n- `PreToolUse`\n- `PostToolUse`\n- `Notification`\n- `Stop`\n- `SubagentStart`\n- `SubagentStop`\n- `SessionEnd`\n\n## Trigger each\n- a permission prompt\n- an `AskUserQuestion`/elicitation\n- a 60 s idle notification\n- an Esc interrupt\n- a subagent run\n\n## Record\n- Save one sanitized payload per event/notification type to `tests/fixtures/payloads/<event>[-<type>].json` (replace real paths, project names and IDs with made-up values).\n- Record the exact user-interrupt marker text found in the transcript.\n- Check whether `herdr agent focus` takes a pane ID or agent ID and whether it raises the host terminal.\n\n## Done when\nUpdate the 'Open questions' checklist in `doc/PRD.md` with the answers, then remove the capture hook.\n",
@@ -566,7 +577,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-001"
+        "fffdcb43-f182-8837-8162-ecb6944dfe5b"
       ],
       "files": [
         "tests/fixtures/payloads/",
@@ -601,7 +612,9 @@
       ]
     },
     {
-      "id": "T-004",
+      "id": "209cba29-8d06-8ceb-a0f7-06e7f1640491",
+      "number": 4,
+      "key_final": true,
       "name": "Shared shell library: config, time, atomic writes",
       "type": "feature",
       "description": "Create `lib/common.sh` (POSIX sh, sourced by hook and plugin).\n\n## Provide\n1. `load_config` — reads `${CLAUDE_AGENTS_CONFIG:-~/.config/claude-agents/config}` as `key=value` lines (ignore comments/unknown keys, never eval arbitrary content) with defaults `show_interactive=1` `show_headless=1` `show_subagents=1` `show_ide=1` `stale_minutes=30` `use_registry=1` `instant_refresh=1` `icon=sparkle` `store_prompt_preview=1` `state_dir=${CLAUDE_AGENTS_STATE_DIR:-~/.claude/swiftbar-agents}`;\n2. `set_config KEY VALUE` — rewrites one key atomically;\n3. `now_ms` — epoch milliseconds using stock macOS tools (e.g. `perl -MTime::HiRes`);\n4. `atomic_write FILE` — reads stdin, writes `FILE.tmp.$$` in the same dir, then `mv`;\n5. `find_jq` — `/usr/bin/jq`, then `/opt/homebrew/bin/jq`, `/usr/local/bin/jq`, else empty;\n6. `log_once KEY MSG` — appends to `$state_dir/plugin.log` only if `KEY` not logged before.\n",
@@ -613,7 +626,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-001"
+        "fffdcb43-f182-8837-8162-ecb6944dfe5b"
       ],
       "files": [
         "lib/common.sh"
@@ -643,7 +656,9 @@
       ]
     },
     {
-      "id": "T-005",
+      "id": "7862e75e-22b3-890f-9b41-27d5a7dfb966",
+      "number": 5,
+      "key_final": true,
       "name": "Tests for lib/common.sh",
       "type": "test",
       "description": "Add `tests/common.bats` covering the cases below.\n\n## Tests\n- defaults when no config file;\n- overrides from a config file;\n- unknown keys and malicious lines (e.g. `x=$(touch pwned)`) are ignored and not executed;\n- `set_config` changes one key and keeps others;\n- `now_ms` returns a 13-digit number;\n- `atomic_write` leaves no `.tmp` file and produces exact content;\n- `find_jq` returns a path when `jq` exists;\n- `log_once` writes a key only once.\n",
@@ -653,8 +668,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-002",
-        "T-004"
+        "a5d07815-08e6-8c2d-b5af-9a8132806159",
+        "209cba29-8d06-8ceb-a0f7-06e7f1640491"
       ],
       "files": [
         "tests/common.bats"
@@ -684,7 +699,9 @@
       ]
     },
     {
-      "id": "T-006",
+      "id": "dc373d27-137a-8f44-90c1-001aa257a818",
+      "number": 6,
+      "key_final": true,
       "name": "CI: shellcheck and bats on macOS",
       "type": "infra",
       "description": "Add `.github/workflows/ci.yml` running on `push` and `pull_request` on `macos-latest`.\n\n## Steps\n1. Install bats-core and shellcheck via Homebrew.\n2. Run `shellcheck -s sh` on `hooks/*.sh`, `swiftbar/*.sh`, `lib/*.sh`, `install.sh`, `uninstall.sh` (skip files that don't exist yet).\n3. Then run `tests/run.sh`.\n",
@@ -694,7 +711,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-002"
+        "a5d07815-08e6-8c2d-b5af-9a8132806159"
       ],
       "files": [
         ".github/workflows/ci.yml"
@@ -727,7 +744,9 @@
       ]
     },
     {
-      "id": "T-007",
+      "id": "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a",
+      "number": 7,
+      "key_final": true,
       "name": "state-hook.sh skeleton and event dispatch",
       "type": "feature",
       "description": "Create `hooks/state-hook.sh` (POSIX sh, executable).\n\n## Details\nIt resolves its own directory (following symlinks) to source `../lib/common.sh`, reads the full hook JSON from stdin, extracts `hook_event_name` and `session_id` with `jq`, and dispatches to one function per event (stubs for now).\n\n## Hard rules from the PRD\n- never `set -e`;\n- trap and swallow all errors;\n- always exit 0;\n- print nothing to stdout or stderr;\n- exit early if `jq` is missing or `session_id` is empty.\n\n## `write_state` helper\nProvide `write_state` helper that:\n- merges a `jq` object into `$state_dir/<session_id>.json` (creating it with `\"v\":1` if absent),\n- sets `updatedAt=now_ms`,\n- sets `stateSince=now_ms` only when `state` actually changes,\n- and writes atomically.\n",
@@ -738,7 +757,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-004"
+        "209cba29-8d06-8ceb-a0f7-06e7f1640491"
       ],
       "files": [
         "hooks/state-hook.sh"
@@ -768,7 +787,9 @@
       ]
     },
     {
-      "id": "T-008",
+      "id": "e46fda84-c6ef-84de-b258-949e8c7c8c71",
+      "number": 8,
+      "key_final": true,
       "name": "SessionStart handler: PID walk and session metadata",
       "type": "feature",
       "description": "Implement the `SessionStart` handler in `hooks/state-hook.sh`.\n\n## PID walk\nWalk up parent processes from `$PPID` (`ps -o ppid=,comm=`) to the first ancestor whose command basename is `claude` (or a known IDE/desktop host binary per T-003 findings); record its `pid` and `ps -o lstart= -p <pid>` as `procStart`. If none found, omit `pid`/`procStart`.\n\n## Session metadata\nAlso record `cwd` and `transcript_path` from the payload, `herdrPane` from `$HERDR_PANE_ID`, `termBundleId` from `$__CFBundleIdentifier`, and `kind` from `$CLAUDE_CODE_ENTRYPOINT`:\n- `cli` → `interactive`\n- `sdk-*` or a `-p`/`--print` flag in the parent's args → `headless`\n- IDE values → `ide`\n- `desktop` → `desktop`\n- unknown → `interactive`\n\nWrite `state=idle`.\n",
@@ -782,8 +803,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-007",
-        "T-003"
+        "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a",
+        "4e464bd2-b815-8755-beef-fc7214c752d1"
       ],
       "files": [
         "hooks/state-hook.sh"
@@ -813,7 +834,9 @@
       ]
     },
     {
-      "id": "T-009",
+      "id": "a892f2ca-ab6f-87ff-a376-e1605b5298b5",
+      "number": 9,
+      "key_final": true,
       "name": "Busy handlers: UserPromptSubmit, PreToolUse, PostToolUse",
       "type": "feature",
       "description": "Implement the busy handlers in `hooks/state-hook.sh`.\n\n## Handlers\n- `UserPromptSubmit` → `state=busy` and, if `store_prompt_preview=1`, `promptPreview` = first 80 characters of the prompt with newlines collapsed (omit the field otherwise). Prompts starting with `<task-notification>` are background-task results (see `tests/fixtures/payloads/UserPromptSubmit-task-notification.json`): set busy but keep the existing `promptPreview`.\n- `PreToolUse` → `state=busy`, `lastTool=tool_name`;\n- `PostToolUse` → `state=busy`.\n\nClear `reason` and `message` on every busy write.\n",
@@ -826,7 +849,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-007"
+        "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a"
       ],
       "files": [
         "hooks/state-hook.sh"
@@ -856,7 +879,9 @@
       ]
     },
     {
-      "id": "T-010",
+      "id": "2d0d5099-5363-8f12-8308-7b2c304636f2",
+      "number": 10,
+      "key_final": true,
       "name": "Notification and Stop handlers",
       "type": "feature",
       "description": "Implement in `hooks/state-hook.sh` using `tests/fixtures/payloads/`.\n\n## Notification\n- `notification_type=permission_prompt` → `state=waiting`, `message=<message>`, `reason=question` if the session's `lastTool` is `AskUserQuestion`, else `reason=permission`;\n- `notification_type=elicitation_dialog` → `state=waiting`, `reason=question`;\n- `notification_type=idle_prompt` → `state=idle`.\n- If `notification_type` is missing, fall back to the message text ('needs your permission' → `permission`, 'waiting for your input' → `idle`).\n\n## Stop\n`Stop` → `state=idle`, clear `reason`/`message`.\n\n`PermissionRequest` needs no handling (the `Notification` follows it).\n",
@@ -870,8 +895,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-007",
-        "T-003"
+        "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a",
+        "4e464bd2-b815-8755-beef-fc7214c752d1"
       ],
       "files": [
         "hooks/state-hook.sh"
@@ -901,7 +926,9 @@
       ]
     },
     {
-      "id": "T-011",
+      "id": "eb9e429b-c3b8-8c7d-afe1-2d4625184c46",
+      "number": 11,
+      "key_final": true,
       "name": "SessionEnd handler deletes the state file",
       "type": "feature",
       "description": "Implement `SessionEnd` in `hooks/state-hook.sh`: remove `$state_dir/<session_id>.json` if present. Must succeed silently if the file is already gone.\n",
@@ -913,7 +940,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-007"
+        "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a"
       ],
       "files": [
         "hooks/state-hook.sh"
@@ -943,7 +970,9 @@
       ]
     },
     {
-      "id": "T-012",
+      "id": "1c87d351-07d0-8a83-96c0-d875e6399de7",
+      "number": 12,
+      "key_final": true,
       "name": "Tests for state-hook.sh",
       "type": "test",
       "description": "Add `tests/hook.bats` feeding the fixture payloads from `tests/fixtures/payloads/` into `hooks/state-hook.sh` and asserting the resulting state file.\n\n## Tests\n- `SessionStart` writes `idle` with `v=1`, `cwd`, `kind`, `herdrPane`/`termBundleId` from env;\n- busy events set `busy` and `lastTool`/`promptPreview` (and no preview when `store_prompt_preview=0`);\n- permission and question notifications set `waiting` with the right `reason`;\n- idle notification and `Stop` set `idle`;\n- `stateSince` changes only on state change;\n- `SessionEnd` deletes the file.\n\n## Also assert\nExit code 0 and empty stdout/stderr for every event, including malformed JSON, empty stdin and missing `jq` (`PATH` without `jq`).\n",
@@ -958,11 +987,11 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-002",
-        "T-008",
-        "T-009",
-        "T-010",
-        "T-011"
+        "a5d07815-08e6-8c2d-b5af-9a8132806159",
+        "e46fda84-c6ef-84de-b258-949e8c7c8c71",
+        "a892f2ca-ab6f-87ff-a376-e1605b5298b5",
+        "2d0d5099-5363-8f12-8308-7b2c304636f2",
+        "eb9e429b-c3b8-8c7d-afe1-2d4625184c46"
       ],
       "files": [
         "tests/hook.bats"
@@ -992,7 +1021,9 @@
       ]
     },
     {
-      "id": "T-013",
+      "id": "59bd085f-59b3-878f-b7b1-34b1c8a2fcb2",
+      "number": 13,
+      "key_final": true,
       "name": "Claude Code plugin manifest and hooks.json",
       "type": "infra",
       "description": "Add `.claude-plugin/plugin.json` and `hooks/hooks.json` for the Claude Code plugin.\n\n## Change\n- `.claude-plugin/plugin.json`: name `claude-agents`, version `0.1.0`, description, MIT license, repository placeholder.\n- `hooks/hooks.json` registering `${CLAUDE_PLUGIN_ROOT}/hooks/state-hook.sh` for `SessionStart`, `UserPromptSubmit`, `PreToolUse`, `PostToolUse`, `Notification`, `Stop`, `SubagentStart`, `SubagentStop` and `SessionEnd`, all with `\"async\": true` and a short timeout.\n\n## Verify\nVerify locally with `claude --plugin-dir .` that state files appear in `~/.claude/swiftbar-agents/` and that existing user hooks still run. Document this local dev workflow in `CONTRIBUTING.md`.\n",
@@ -1005,7 +1036,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-007"
+        "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a"
       ],
       "files": [
         ".claude-plugin/plugin.json",
@@ -1040,7 +1071,9 @@
       ]
     },
     {
-      "id": "T-014",
+      "id": "8684f45b-a11a-8482-bdf5-71d456fc7820",
+      "number": 14,
+      "key_final": true,
       "name": "SwiftBar plugin skeleton: load and validate state files",
       "type": "feature",
       "description": "Create `swiftbar/claude-agents.5s.sh` (POSIX sh, executable) that loads and validates the state files.\n\n## Details\n- SwiftBar metadata headers: `<xbar.title>`, `<xbar.version>`, `<xbar.author>`, `<xbar.desc>`, `<swiftbar.hideRunInTerminal>true`, `<swiftbar.hideLastUpdated>true`, `<swiftbar.hideDisappearPlugin>true`.\n- Resolve its real path (it will be symlinked) to source `../lib/common.sh`.\n- If `find_jq` returns nothing, print a warning menu-bar item and a dropdown line explaining how to install `jq`, then exit 0.\n- Load every `$state_dir/*.json` in one `jq` invocation, skipping unparseable files and files with `v>1` (count them; if any, show the warning state per PRD 'Menu-bar item' table).\n- Output for now: a placeholder line with the session count.\n",
@@ -1051,7 +1084,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-004"
+        "209cba29-8d06-8ceb-a0f7-06e7f1640491"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1081,7 +1114,9 @@
       ]
     },
     {
-      "id": "T-015",
+      "id": "8ee853dd-2c61-81ce-a17c-f3d25d5a84db",
+      "number": 15,
+      "key_final": true,
       "name": "Process snapshot and C1 liveness check",
       "type": "feature",
       "description": "In `swiftbar/claude-agents.5s.sh` take exactly one process snapshot per run and add the C1 liveness check.\n\n## Details\n- Snapshot: `ps -axo pid=,ppid=,lstart=,comm=` (keep it in a variable/temp file for later checks C4/C5).\n- For each session with a `pid`: if the `pid` is not in the snapshot, or its `lstart` differs from `procStart`, delete the state file and drop the session.\n- Sessions without `pid` are kept (rely on `SessionEnd` and C5).\n- Structure the code so checks run in order C1..C5 per session and the first one that changes or removes a session wins.\n",
@@ -1094,7 +1129,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-014"
+        "8684f45b-a11a-8482-bdf5-71d456fc7820"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1124,7 +1159,9 @@
       ]
     },
     {
-      "id": "T-016",
+      "id": "656bfb50-d500-8e65-b4e8-0a35ffc38f06",
+      "number": 16,
+      "key_final": true,
       "name": "Menu-bar item: most urgent state and count",
       "type": "feature",
       "description": "Render the first output line per the PRD 'Menu-bar item' table: priority `waiting` > `idle` > `uncertain` > `busy` > `none`.\n\n## Count\nShow the count of sessions in the winning state:\n- for `busy`: total sessions;\n- for `none`: no count;\n- for `uncertain`: '?' + count.\n\n## Icon and color\nUse SwiftBar `sfimage=` with a distinct SF Symbol variant per state derived from the configured `icon` (e.g. `sparkle`, exclamationmark-badged variant for waiting) and `sfcolor=` with light,dark color pairs:\n- red for waiting,\n- yellow for idle,\n- gray for uncertain,\n- dimmed secondary for busy,\n- faint for none.\n\nColor must never be the only signal.\n",
@@ -1139,7 +1176,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-014"
+        "8684f45b-a11a-8482-bdf5-71d456fc7820"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1169,7 +1206,9 @@
       ]
     },
     {
-      "id": "T-017",
+      "id": "ab99ce6b-4ecc-8bdf-9525-907ef9d20141",
+      "number": 17,
+      "key_final": true,
       "name": "Dropdown session rows",
       "type": "feature",
       "description": "After `---`, render one row per session sorted `waiting`, `idle`, `uncertain`, `busy`; within a state, longest time in state (oldest `stateSince`) first.\n\n## Row\n- Label = `cwd` basename + ' — ' + title, where title is `promptPreview` for now (a title-source function so T-027 can add herdr titles), truncated to 48 characters with '…'.\n- Right side = state word (permission, question, idle, working, no activity) + ' · ' + duration since `stateSince` formatted as 12s / 4m / 2h / 3d.\n- Use a leading glyph per state (●, ○, ?) and SwiftBar params `font=Menlo` or `ansi`/tab alignment so the right side lines up.\n- Escape '|' in titles so SwiftBar params aren't broken.\n",
@@ -1182,7 +1221,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-016"
+        "656bfb50-d500-8e65-b4e8-0a35ffc38f06"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1212,7 +1251,9 @@
       ]
     },
     {
-      "id": "T-018",
+      "id": "a6b7d8ed-196a-89fb-9587-5b02e001e8fc",
+      "number": 18,
+      "key_final": true,
       "name": "Row submenus and footer items",
       "type": "feature",
       "description": "Under each row add a SwiftBar submenu (`--` prefix), and add the footer items.\n\n## Submenu\n- Copy session ID\n- Copy cwd (`pbcopy` via `bash=` running the plugin itself with an action argument, `terminal=false`)\n- Open folder in Finder (`open <cwd>`)\n- Reveal transcript (`open -R <transcriptPath>`, only if set)\n\nMake the plugin dispatch action arguments (`$1` = `copy`|`open`|`reveal`) before rendering.\n\n## Footer\nAfter `---`: Refresh (`refresh=true`). Leave placeholders for the Show and Settings items added in phase 4.\n",
@@ -1224,7 +1265,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-017"
+        "ab99ce6b-4ecc-8bdf-9525-907ef9d20141"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1254,7 +1295,9 @@
       ]
     },
     {
-      "id": "T-019",
+      "id": "7187c09f-983c-8a26-bfae-0f2d6ef4944a",
+      "number": 19,
+      "key_final": true,
       "name": "Tests for plugin core rendering",
       "type": "test",
       "description": "Add `tests/plugin.bats` with fixture state files and a stubbed `ps`.\n\n## Tests\n- menu bar shows waiting with red and correct count when one session waits;\n- idle wins over busy;\n- all-busy shows dimmed with total count;\n- no files shows faint icon with no count;\n- corrupt and `v=2` files trigger the warning state;\n- missing `jq` shows the `jq` hint;\n- rows sort correctly by state then age;\n- truncation at 48 chars;\n- duration formatting;\n- '|' in a title is escaped;\n- C1 removes a session whose `pid` is absent or whose `lstart` differs and deletes its file;\n- submenu action arguments call `pbcopy`/`open` stubs with the right values.\n",
@@ -1272,11 +1315,11 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-002",
-        "T-015",
-        "T-016",
-        "T-017",
-        "T-018"
+        "a5d07815-08e6-8c2d-b5af-9a8132806159",
+        "8ee853dd-2c61-81ce-a17c-f3d25d5a84db",
+        "656bfb50-d500-8e65-b4e8-0a35ffc38f06",
+        "ab99ce6b-4ecc-8bdf-9525-907ef9d20141",
+        "a6b7d8ed-196a-89fb-9587-5b02e001e8fc"
       ],
       "files": [
         "tests/plugin.bats",
@@ -1310,7 +1353,9 @@
       ]
     },
     {
-      "id": "T-020",
+      "id": "5e5507ee-396b-8352-a651-76f2f31a698d",
+      "number": 20,
+      "key_final": true,
       "name": "Instant refresh poke with debounce",
       "type": "feature",
       "description": "At the end of every state write in `hooks/state-hook.sh`, if `instant_refresh=1`, run `open -g 'swiftbar://refreshplugin?name=claude-agents'` in the background, but only if `$state_dir/.last-poke` is older than 500 ms (compare stored `now_ms`); update `.last-poke` atomically. Must not add measurable latency: background the `open` call and never wait on it.\n",
@@ -1323,8 +1368,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-007",
-        "T-014"
+        "05d06f9d-98b8-88ac-937d-3c10a9c9ea4a",
+        "8684f45b-a11a-8482-bdf5-71d456fc7820"
       ],
       "files": [
         "hooks/state-hook.sh"
@@ -1354,7 +1399,9 @@
       ]
     },
     {
-      "id": "T-021",
+      "id": "924101fa-4e36-8542-b8fd-4ccd34550e64",
+      "number": 21,
+      "key_final": true,
       "name": "C2 registry override (newest wins)",
       "type": "feature",
       "description": "In the plugin, when `use_registry=1` and `${CLAUDE_AGENTS_REGISTRY_DIR:-~/.claude/sessions}/<pid>.json` exists with matching `sessionId` and a `status` field, let the newer registry status win.\n\n## Override\nIf its `statusUpdatedAt` > the hook file's `updatedAt`, render using its `status`:\n- `busy` → `busy`\n- `waiting` → `waiting` with `reason` from `waitingFor`\n- `idle` → `idle`\n- unknown values ignored.\n\n## Rules\n- Never write the hook state file.\n- If the registry file lacks `status`, ignore it and `log_once 'registry-schema'`.\n",
@@ -1367,7 +1414,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-015"
+        "8ee853dd-2c61-81ce-a17c-f3d25d5a84db"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1397,7 +1444,9 @@
       ]
     },
     {
-      "id": "T-022",
+      "id": "963432b2-0ce0-8e7e-8a4d-71744f6b1229",
+      "number": 22,
+      "key_final": true,
       "name": "C3 interrupt detection from transcript tail",
       "type": "feature",
       "description": "In the plugin, for sessions `busy` or `waiting` after C1/C2 with a readable `transcriptPath`, detect an interrupt from the transcript tail.\n\n## Details\n1. Read only the last 8192 bytes (`tail -c 8192`, dropping the first partial line).\n2. Find the latest entry that is a real user prompt (`type=user` with string content or a text block that is not a `tool_result`).\n3. If after it there is a user text entry containing '[Request interrupted by user' (constant `INTERRUPT_MARKER`) or a `type=system` entry with `subtype=turn_duration`, render the session as `idle`.\n\nSee `tests/fixtures/transcripts/`:\n- `denied-permission` → `idle`\n- `completed-turn` → `idle`\n- `esc-before-output` → no change\n\nDo not write the state file.\n",
@@ -1409,8 +1458,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-015",
-        "T-003"
+        "8ee853dd-2c61-81ce-a17c-f3d25d5a84db",
+        "4e464bd2-b815-8755-beef-fc7214c752d1"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1440,7 +1489,9 @@
       ]
     },
     {
-      "id": "T-023",
+      "id": "e18d1e05-c678-8b53-aa3a-51b727c47f6f",
+      "number": 23,
+      "key_final": true,
       "name": "C4 approved-tool detection via child processes",
       "type": "feature",
       "description": "In the plugin, for sessions `waiting` with a `pid`, detect an approved tool from its child processes.\n\n## Details\n- Using the single `ps` snapshot from T-015, find child processes of the `pid` (`ppid` match) whose `lstart` is later than `stateSince`, ignoring `comm` `caffeinate` (Claude Code starts one per turn).\n- If any remain, render the session as `busy` (the permission was approved and a tool is running; the spike saw a `/bin/zsh` child).\n- Long-lived children started before `stateSince` (MCP servers) must not trigger it.\n- Convert `lstart` to epoch with `date -j -f` or `perl`, once per process.\n",
@@ -1452,7 +1503,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-015"
+        "8ee853dd-2c61-81ce-a17c-f3d25d5a84db"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1482,7 +1533,9 @@
       ]
     },
     {
-      "id": "T-024",
+      "id": "074d249a-2c07-897d-a51e-af3d69d8fe81",
+      "number": 24,
+      "key_final": true,
       "name": "C5 staleness → uncertain state",
       "type": "feature",
       "description": "In the plugin, when `stale_minutes>0` and a session is still `busy` after C1–C4: if now − max(`updatedAt`, transcript mtime via `stat -f %m`, newest child `lstart`) exceeds `stale_minutes`, render it as `uncertain` ('?', state word 'no activity', duration since that latest activity). Waiting and idle sessions are never marked stale.\n",
@@ -1494,7 +1547,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-015"
+        "8ee853dd-2c61-81ce-a17c-f3d25d5a84db"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1524,7 +1577,9 @@
       ]
     },
     {
-      "id": "T-025",
+      "id": "d32e8cfc-001e-86c2-82e5-ba6569f4c436",
+      "number": 25,
+      "key_final": true,
       "name": "Tests for C2–C5 and refresh poke",
       "type": "test",
       "description": "Extend tests (`tests/checks.bats`, `tests/hook.bats`) for C2–C5 and the refresh poke.\n\n## Tests\n- C2 overrides only when registry is newer, ignores mismatched `sessionId` and missing `status`, and respects `use_registry=0`;\n- C3 flips `busy`→`idle` when the marker is in the tail and not when it's earlier than 8 KB;\n- C4 flips `waiting`→`busy` for a child started after `stateSince` but not for an older child;\n- C5 marks `busy` as `uncertain` past the threshold, never marks `waiting`/`idle`, and is off at `stale_minutes=0`;\n- checks never modify state files;\n- poke calls the stubbed `open` once for two writes within 500 ms and not at all when `instant_refresh=0`.\n",
@@ -1542,12 +1597,12 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-019",
-        "T-020",
-        "T-021",
-        "T-022",
-        "T-023",
-        "T-024"
+        "7187c09f-983c-8a26-bfae-0f2d6ef4944a",
+        "5e5507ee-396b-8352-a651-76f2f31a698d",
+        "924101fa-4e36-8542-b8fd-4ccd34550e64",
+        "963432b2-0ce0-8e7e-8a4d-71744f6b1229",
+        "e18d1e05-c678-8b53-aa3a-51b727c47f6f",
+        "074d249a-2c07-897d-a51e-af3d69d8fe81"
       ],
       "files": [
         "tests/checks.bats",
@@ -1578,7 +1633,9 @@
       ]
     },
     {
-      "id": "T-026",
+      "id": "ae5577f7-ec53-8b8e-a1f3-26342f65d3e3",
+      "number": 26,
+      "key_final": true,
       "name": "Fail-safe herdr focus on row click",
       "type": "feature",
       "description": "Implement a single `focus_session` function in the plugin (the extension point for future integrations).\n\n## Click action\n- A row gets `bash=<plugin> focus <session_id> terminal=false refresh=true` only if `herdrPane` is set and a `herdr` binary is found (`PATH`, then `/opt/homebrew/bin`, `/usr/local/bin`).\n- Rows without it get no click action and a disabled 'not in herdr' submenu line.\n\n## Focus\n1. Run `herdr agent focus <pane>` (use the target form confirmed in T-003),\n2. then `open -b <termBundleId>` if set.\n\nEach step is time-limited (~2 s, via a background process plus `kill` since macOS has no `timeout`) and errors are swallowed; never launch herdr, open new windows, or activate any other app.\n",
@@ -1591,8 +1648,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-018",
-        "T-003"
+        "a6b7d8ed-196a-89fb-9587-5b02e001e8fc",
+        "4e464bd2-b815-8755-beef-fc7214c752d1"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1622,7 +1679,9 @@
       ]
     },
     {
-      "id": "T-027",
+      "id": "d281f554-6f92-8d12-bc39-772306e0f2cb",
+      "number": 27,
+      "key_final": true,
       "name": "Row titles from herdr terminal titles",
       "type": "feature",
       "description": "Extend the title-source function to use herdr terminal titles first.\n\n## Details\nIf herdr is available, call `herdr agent list` once per refresh (time-limited ~1 s, errors swallowed), build a map of `agent_session.value` (Claude session ID) → `terminal_title_stripped`, and use it as the first title source.\n\n## Fallback order per PRD\n1. herdr title,\n2. Claude Code session name (from the registry file's `name` if present),\n3. `promptPreview`.\n",
@@ -1632,7 +1691,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-017"
+        "ab99ce6b-4ecc-8bdf-9525-907ef9d20141"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1662,7 +1721,9 @@
       ]
     },
     {
-      "id": "T-028",
+      "id": "7f9ac2a1-064e-8f07-8a4d-0edac1f9663a",
+      "number": 28,
+      "key_final": true,
       "name": "Subagent tracking in the hook",
       "type": "feature",
       "description": "Implement `SubagentStart` and `SubagentStop` in `hooks/state-hook.sh` (payloads in `tests/fixtures/payloads/`).\n\n## Details\n- On `SubagentStart` add `subagents[agent_id] = {type: agent_type, since: now_ms}` to the parent session's file;\n- on `SubagentStop` delete `subagents[agent_id]`.\n- Ignore `SubagentStop` events with an empty `agent_type` (one fires after every `Stop` with no matching start).\n- Read-modify-write with atomic `mv`.\n- Subagent events must not change the parent's state.\n",
@@ -1675,8 +1736,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-009",
-        "T-003"
+        "a892f2ca-ab6f-87ff-a376-e1605b5298b5",
+        "4e464bd2-b815-8755-beef-fc7214c752d1"
       ],
       "files": [
         "hooks/state-hook.sh"
@@ -1706,7 +1767,9 @@
       ]
     },
     {
-      "id": "T-029",
+      "id": "c9f83cfe-3729-80b1-8bd4-bb908635ba4f",
+      "number": 29,
+      "key_final": true,
       "name": "Render subagent rows under their parent",
       "type": "feature",
       "description": "In the dropdown, after each session row, render its subagents indented (`    ↳ subagent: <type>   working · <duration>`) when `show_subagents=1`. Subagents never count toward the menu-bar state or counts and are not clickable.\n",
@@ -1718,8 +1781,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-028",
-        "T-017"
+        "7f9ac2a1-064e-8f07-8a4d-0edac1f9663a",
+        "ab99ce6b-4ecc-8bdf-9525-907ef9d20141"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1749,7 +1812,9 @@
       ]
     },
     {
-      "id": "T-030",
+      "id": "424aebb1-4f91-8e26-9937-2b954e04513c",
+      "number": 30,
+      "key_final": true,
       "name": "Session-kind filter toggles",
       "type": "feature",
       "description": "Add a 'Show' section to the footer with four checkmark items reflecting `show_interactive`/`show_headless`/`show_subagents`/`show_ide` (`checked=true`).\n\n## Items\n- Interactive\n- Headless\n- Subagents\n- IDE/Desktop\n\n## Behavior\n- Clicking runs `<plugin> toggle <key>` which flips the value via `set_config`, with `refresh=true`.\n- Sessions whose `kind` is hidden are excluded from rows and from menu-bar counts.\n- Defaults: all on.\n",
@@ -1762,8 +1827,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-017",
-        "T-008"
+        "ab99ce6b-4ecc-8bdf-9525-907ef9d20141",
+        "e46fda84-c6ef-84de-b258-949e8c7c8c71"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1793,7 +1858,9 @@
       ]
     },
     {
-      "id": "T-031",
+      "id": "50d43212-7043-818c-ae45-263f110713f7",
+      "number": 31,
+      "key_final": true,
       "name": "Settings submenu",
       "type": "feature",
       "description": "Add a 'Settings…' submenu.\n\n## Items\n- Stale threshold (10m, 30m, 60m, Off — checkmark on current; sets `stale_minutes` 10/30/60/0)\n- Instant refresh (toggle `instant_refresh`)\n- Use Claude Code registry (toggle `use_registry`)\n- Store prompt preview (toggle `store_prompt_preview`)\n- Reveal config file (`open -R`, creating the file with defaults first if missing)\n\n## Details\nAll via `<plugin> set <key> <value>` / `toggle <key>` with `refresh=true`. Validate values; ignore anything not on the allowed list.\n",
@@ -1804,7 +1871,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-018"
+        "a6b7d8ed-196a-89fb-9587-5b02e001e8fc"
       ],
       "files": [
         "swiftbar/claude-agents.5s.sh"
@@ -1834,7 +1901,9 @@
       ]
     },
     {
-      "id": "T-032",
+      "id": "44e2bed4-e022-8e95-860f-60cf46977a94",
+      "number": 32,
+      "key_final": true,
       "name": "Tests for focus, titles, subagents, filters, settings",
       "type": "test",
       "description": "Add `tests/reach.bats` for focus, titles, subagents, filters and settings.\n\n## Tests\n- rows with `herdrPane` and a stub `herdr` get a focus action, rows without get none and show 'not in herdr';\n- focus calls `herdr` then `open -b` with the right args;\n- a failing or hanging `herdr` stub doesn't hang the plugin (>2 s) and calls nothing else;\n- herdr titles are preferred over `promptPreview`, and a failing `herdr agent list` falls back cleanly;\n- `SubagentStart`/`SubagentStop` add and remove entries without touching state;\n- subagent rows render and don't affect counts;\n- toggles flip config and hide kinds from rows and counts;\n- settings accept only allowed values.\n",
@@ -1848,13 +1917,13 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-019",
-        "T-026",
-        "T-027",
-        "T-028",
-        "T-029",
-        "T-030",
-        "T-031"
+        "7187c09f-983c-8a26-bfae-0f2d6ef4944a",
+        "ae5577f7-ec53-8b8e-a1f3-26342f65d3e3",
+        "d281f554-6f92-8d12-bc39-772306e0f2cb",
+        "7f9ac2a1-064e-8f07-8a4d-0edac1f9663a",
+        "c9f83cfe-3729-80b1-8bd4-bb908635ba4f",
+        "424aebb1-4f91-8e26-9937-2b954e04513c",
+        "50d43212-7043-818c-ae45-263f110713f7"
       ],
       "files": [
         "tests/reach.bats"
@@ -1884,7 +1953,9 @@
       ]
     },
     {
-      "id": "T-033",
+      "id": "59493ce4-674f-8465-aa77-fe9c8e3c1b0e",
+      "number": 33,
+      "key_final": true,
       "name": "install.sh for non-plugin installs",
       "type": "infra",
       "description": "Create `install.sh` for non-plugin installs.\n\n## Steps\n1. Require `jq` (`find_jq`).\n2. Back up `~/.claude/settings.json` to `settings.json.bak-claude-agents-<timestamp>`.\n3. For each event in `hooks/hooks.json`, append a hook entry pointing at the absolute path of `hooks/state-hook.sh` with `async=true` and a marker field or command suffix (e.g. `# claude-agents`) so uninstall can find it; never replace or reorder existing entries; skip if already installed (idempotent).\n4. Then symlink `swiftbar/claude-agents.5s.sh` into `defaults read com.ameba.SwiftBar PluginDirectory`, or prompt for a folder if unset.\n5. Print what was done.\n",
@@ -1897,8 +1968,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-013",
-        "T-014"
+        "59bd085f-59b3-878f-b7b1-34b1c8a2fcb2",
+        "8684f45b-a11a-8482-bdf5-71d456fc7820"
       ],
       "files": [
         "install.sh"
@@ -1928,7 +1999,9 @@
       ]
     },
     {
-      "id": "T-034",
+      "id": "8be49aaa-e01f-8acb-94d9-47637e86da97",
+      "number": 34,
+      "key_final": true,
       "name": "uninstall.sh",
       "type": "infra",
       "description": "Create `uninstall.sh`. Idempotent.\n\n## Steps\n1. Back up `settings.json`.\n2. Remove only hook entries carrying the `claude-agents` marker (dropping event arrays/matcher groups left empty by the removal, but nothing else).\n3. Remove the SwiftBar symlink if it points at this repo.\n4. Offer (y/N) to delete `~/.claude/swiftbar-agents` and `~/.config/claude-agents`.\n",
@@ -1940,7 +2013,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-033"
+        "59493ce4-674f-8465-aa77-fe9c8e3c1b0e"
       ],
       "files": [
         "uninstall.sh"
@@ -1970,7 +2043,9 @@
       ]
     },
     {
-      "id": "T-035",
+      "id": "63e3376a-c71f-80cf-96ea-1283c833a8d7",
+      "number": 35,
+      "key_final": true,
       "name": "Tests for install and uninstall",
       "type": "test",
       "description": "Add `tests/install.bats` using a temp `HOME` with a fixture `settings.json` that already has unrelated hooks (a `SessionStart` hook with a matcher and an async `PostToolUse` audit hook) and a stubbed `defaults`.\n\n## Tests\n- install adds our entries, keeps existing ones byte-identical and in order, creates a backup, links the plugin;\n- running install twice adds nothing;\n- uninstall removes exactly our entries and the symlink and leaves the rest identical to the original.\n",
@@ -1983,9 +2058,9 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-002",
-        "T-033",
-        "T-034"
+        "a5d07815-08e6-8c2d-b5af-9a8132806159",
+        "59493ce4-674f-8465-aa77-fe9c8e3c1b0e",
+        "8be49aaa-e01f-8acb-94d9-47637e86da97"
       ],
       "files": [
         "tests/install.bats",
@@ -2019,7 +2094,9 @@
       ]
     },
     {
-      "id": "T-036",
+      "id": "c977bcb3-ba13-87a3-a748-de6d6779b30f",
+      "number": 36,
+      "key_final": true,
       "name": "Marketplace packaging for /plugin install",
       "type": "infra",
       "description": "Add `.claude-plugin/marketplace.json` listing the `claude-agents` plugin from this repo so users can `/plugin marketplace add <owner>/<repo>` then `/plugin install claude-agents`. Bump `plugin.json` version to `1.0.0-rc.1`. Verify the install flow end to end in a clean Claude Code profile and note the exact commands for the README.\n",
@@ -2031,7 +2108,7 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-013"
+        "59bd085f-59b3-878f-b7b1-34b1c8a2fcb2"
       ],
       "files": [
         ".claude-plugin/marketplace.json",
@@ -2062,7 +2139,9 @@
       ]
     },
     {
-      "id": "T-037",
+      "id": "b49124c4-3704-88d4-84e6-08199e2d6a29",
+      "number": 37,
+      "key_final": true,
       "name": "Performance benchmark for plugin and hook",
       "type": "test",
       "description": "Add `tests/bench.sh` that generates 10 realistic state files (mixed states, transcripts, registry files) in a temp dir, runs the plugin 20 times and the hook 50 times, and reports median/p95 wall time.\n\n## Done when\n- Fail (exit 1) if plugin median > 150 ms or hook median > 20 ms, per PRD success criteria.\n- Fix any hot spots found (e.g. per-session `jq` calls).\n",
@@ -2073,8 +2152,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-025",
-        "T-032"
+        "d32e8cfc-001e-86c2-82e5-ba6569f4c436",
+        "44e2bed4-e022-8e95-860f-60cf46977a94"
       ],
       "files": [
         "tests/bench.sh"
@@ -2108,7 +2187,9 @@
       ]
     },
     {
-      "id": "T-038",
+      "id": "a2db87ad-dad6-83e7-844b-706da6600abc",
+      "number": 38,
+      "key_final": true,
       "name": "Finalize README for release",
       "type": "docs",
       "description": "Update `README.md` for release.\n\n## Change\n- remove the 'design phase' notice;\n- replace planned install steps with the verified commands from T-033 and T-036;\n- add the `state_dir` key to the config table;\n- add a troubleshooting section (`jq` missing, SwiftBar folder unset, warning icon meaning, where `plugin.log` lives);\n- and add screenshot placeholders (`doc/screenshots/*.png`) for each menu-bar state.\n\nKeep all examples using made-up project names.\n",
@@ -2120,8 +2201,8 @@
       ],
       "status": "done",
       "dependencies": [
-        "T-033",
-        "T-036"
+        "59493ce4-674f-8465-aa77-fe9c8e3c1b0e",
+        "c977bcb3-ba13-87a3-a748-de6d6779b30f"
       ],
       "files": [
         "README.md"
@@ -2154,7 +2235,9 @@
       ]
     },
     {
-      "id": "T-039",
+      "id": "60ca7c34-c1f4-837b-bbbd-a93f0115a8ec",
+      "number": 39,
+      "key_final": true,
       "name": "Use a zzz icon for idle and add an icon legend to the README",
       "type": "polish",
       "description": "Replace the idle menu-bar symbol `checkmark.circle` with the SF Symbol `zzz` (same idle color) and update the tests that check it. Expand the README 'What it shows' table into an icon legend: icon, color, what the number counts and meaning, in priority order; note that only the most urgent state is shown and icons never animate.\n",
@@ -2190,7 +2273,9 @@
       ]
     },
     {
-      "id": "T-040",
+      "id": "481b5ac1-d61f-8398-a0fa-d0758ec36b5e",
+      "number": 40,
+      "key_final": true,
       "name": "Show the state icon on each dropdown row",
       "type": "polish",
       "description": "Replace the text glyph (● ○ ?) at the start of each session row with the same SF Symbol and color the menu bar uses for that state (waiting `exclamationmark.circle.fill` red, idle `zzz` orange, uncertain `questionmark.circle` gray, busy the configured icon dimmed), so rows can be matched to the menu-bar icon. Update tests and the README dropdown example.\n",
@@ -2223,7 +2308,9 @@
       ]
     },
     {
-      "id": "T-041",
+      "id": "5d83d354-dc4f-87d6-80f1-df846edb444c",
+      "number": 41,
+      "key_final": true,
       "name": "Mute a project for an hour or for today from its row",
       "type": "feature",
       "description": "Each session row's submenu gets 'Mute project for 1 hour' and 'Mute project for today' (until local midnight), or 'Unmute project' when muted.\n\n## Mutes\n- Mutes are per project (`cwd`), stored in the state dir outside the session files, and expire on their own.\n- Sending a prompt in a muted project unmutes it (hook records `promptAt`; the plugin drops mutes older than a newer prompt).\n\n## Display\n- A muted session that is idle, stale or busy shows a gray `bell.slash` icon, sorts to the bottom with 'muted until HH:MM', and doesn't count in the menu bar; a waiting session still breaks through.\n- When every shown session is muted the menu bar shows a gray `bell.slash` with no number.\n- 'Unmute all' appears in the footer while anything is muted.\n\n## Done when\nTests, README and PRD.\n",
@@ -2259,7 +2346,9 @@
       ]
     },
     {
-      "id": "T-042",
+      "id": "f7fa75bb-40e4-8fa2-8a62-b87a1473d695",
+      "number": 42,
+      "key_final": true,
       "name": "Show state symbols in color in the menu bar and rows",
       "type": "bugfix",
       "description": "The `zzz`, exclamation, question-mark and `bell.slash` symbols render without their state color in the menu bar (and possibly in rows), although the plugin sends `sfcolor`.\n\n## Change\n- Find out how SwiftBar 2.x colors SF Symbols (`sfcolor` vs `sfconfig` with `renderingMode` Palette/Hierarchical, template images in the status item),\n- make every state symbol show its light/dark color in both the menu bar and the dropdown rows,\n- verify live in light and dark mode,\n- and update tests and the README icon legend.\n",
@@ -2301,7 +2390,9 @@
       ]
     },
     {
-      "id": "T-043",
+      "id": "dc2a7d68-c0b2-8eda-94f4-504f252cd906",
+      "number": 43,
+      "key_final": true,
       "name": "Settings: start automatically, and themes for icons and colors",
       "type": "feature",
       "description": "Extend the dropdown's Settings submenu with a start-at-login toggle and themes.\n\n## Change\n1. A 'Start automatically' toggle that makes the status bar launch at login (find out what is possible from a plugin: SwiftBar's own launch-at-login setting, a LaunchAgent, or opening System Settings > Login Items; fail safe and say which it controls);\n2. a Theme submenu to pick the icon and color for each state (waiting, idle, uncertain, busy, muted, none), with a few built-in themes (e.g. default, monochrome, high contrast) plus per-state overrides stored in the config file (validated: SF Symbol names and `#RRGGBB` or light,dark pairs only).\n\nMenu bar and rows use the chosen theme.\n\n## Done when\nTests, README config table and PRD.\n",
@@ -2309,7 +2400,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-042"
+        "f7fa75bb-40e4-8fa2-8a62-b87a1473d695"
       ],
       "files": [
         "swiftbar/swiftbar-claudecode-minimal.5s.sh",
@@ -2347,7 +2438,9 @@
       ]
     },
     {
-      "id": "T-044",
+      "id": "4e321a04-cb8a-8a1f-ae1e-3dec66c83b1d",
+      "number": 44,
+      "key_final": true,
       "name": "Design: SwiftBar plugin vs standalone app vs atm integration",
       "type": "docs",
       "description": "Write `doc/design/future-architecture.md` comparing three directions for the product. Docs only; no code changes.\n\n## Options\n- (a) stay a SwiftBar plugin,\n- (b) a standalone macOS menu-bar app (e.g. Swift/SwiftUI `MenuBarExtra`: native colors, notifications, launch at login, no SwiftBar dependency, signing and distribution cost),\n- (c) integrating with atm (agentic-task-manager): showing tasks and loop progress next to sessions, or atm's dashboard consuming this project's state files.\n\n## For each\n- what it enables,\n- cost,\n- risks,\n- what of today's hooks and state files carries over,\n- and migration path.\n\nEnd with a recommendation and the open questions for the user.\n",
@@ -2387,7 +2480,9 @@
       ]
     },
     {
-      "id": "T-045",
+      "id": "15def966-7f87-83ca-9255-4f2dde223a1e",
+      "number": 45,
+      "key_final": true,
       "name": "Don't show idle while subagents are still working",
       "type": "bugfix",
       "description": "When a session's subagents are still running and the parent agent is waiting for them, the row and the menu bar show idle (`zzz`), although work is going on.\n\n## Change\nShow it as working, or a distinct 'waiting on subagents' state with its own symbol.\n\n## Discuss first\n**DISCUSS WITH THE USER BEFORE IMPLEMENTING:**\n- which state or symbol to use,\n- whether it counts in the menu bar like busy,\n- and how to detect it reliably (`subagents` map from `SubagentStart`/`SubagentStop` vs `Stop` ordering, background agents vs foreground ones, stale subagent entries when `SubagentStop` is missed).\n",
@@ -2436,7 +2531,9 @@
       ]
     },
     {
-      "id": "T-046",
+      "id": "8635cb34-e960-807c-aa0d-b7ad61a28380",
+      "number": 46,
+      "key_final": true,
       "name": "Deepen the future architecture doc: tech options for B and C",
       "type": "docs",
       "description": "Extend `doc/design/future-architecture.md` with a detailed analysis of option B (standalone app) and C (atm integration).\n\n## Cover\n- concrete tech options (Swift/SwiftUI `MenuBarExtra` vs AppKit `NSStatusItem` vs Tauri/Electron/Go),\n- how the hooks and checks move (shell+`jq` vs a Swift core),\n- whether shell is maintainable by humans,\n- and an intermediate option that eases moving to B or C later (e.g. a Swift core CLI behind the SwiftBar plugin).\n\n## Record the user's answers\n- no user base yet,\n- not targeting SwiftBar users (standalone preferred),\n- Apple Developer account is fine,\n- calling atm from outside is fine,\n- notifications are in scope.\n\nUpdate the recommendation and open questions.\n",
@@ -2476,7 +2573,9 @@
       ]
     },
     {
-      "id": "T-047",
+      "id": "634289c1-0854-8870-b485-56f7a49857e5",
+      "number": 47,
+      "key_final": true,
       "name": "Update the future architecture doc with the user's decisions",
       "type": "docs",
       "description": "Record the user's decisions in `doc/design/future-architecture.md` and add a detailed Homebrew section.\n\n## Record\n- app name `agentic-status-bar`, short form and CLI name `asb`;\n- minimum macOS 14;\n- the hook moves to Swift (no shell left);\n- the SwiftBar plugin is removed once the Swift migration is complete;\n- atm's JSON becomes a stable contract at some point, and we live with drift until then.\n\n## Homebrew section\nFrom the start vs later (own tap vs homebrew/cask, cask vs formula for the CLI, notability rules, `auto_updates` with Sparkle, release automation), with 'later' as the recommendation.\n\nUpdate the recommendation and open questions.\n",
@@ -2516,7 +2615,9 @@
       ]
     },
     {
-      "id": "T-048",
+      "id": "8a86557d-c637-8d7a-8dc7-11f147684081",
+      "number": 48,
+      "key_final": true,
       "name": "Doc: Swift vs alternatives and the cross-platform question",
       "type": "docs",
       "description": "Add a section to `doc/design/future-architecture.md` on Swift vs alternatives and the cross-platform question.\n\n## Answer\n- can Swift do everything for the macOS app or does any part need another language;\n- alternatives (Objective-C, Rust/Tauri, Go, .NET/Avalonia, Electron, Kotlin Compose, Flutter) and reasons to prefer any of them;\n- can Rust/Tauri give one implementation for macOS, Windows and Linux (tray differences, GNOME tray, WSL, process checks, terminal focus, notifications), and at what effort;\n- and a phased path that solidifies on Swift first and moves to a cross-platform stack later, with what to do now to keep that cheap.\n\nUpdate the recommendation and open questions.\n",
@@ -2556,7 +2657,9 @@
       ]
     },
     {
-      "id": "T-049",
+      "id": "39c63c95-32e5-8193-a64b-4a3f9bcbd145",
+      "number": 49,
+      "key_final": true,
       "name": "Swift package skeleton: ASBCore, asb and tests",
       "type": "infra",
       "priority": "P0",
@@ -2605,7 +2708,9 @@
       ]
     },
     {
-      "id": "T-050",
+      "id": "e9eb49bd-e977-8ae6-94a1-1d9631076826",
+      "number": 50,
+      "key_final": true,
       "name": "CI: build and test the Swift package",
       "type": "infra",
       "priority": "P0",
@@ -2617,7 +2722,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-049"
+        "39c63c95-32e5-8193-a64b-4a3f9bcbd145"
       ],
       "files": [
         ".github/workflows/ci.yml",
@@ -2654,7 +2759,9 @@
       ]
     },
     {
-      "id": "T-051",
+      "id": "a181b228-bc53-8a33-83cb-a865cff60af5",
+      "number": 51,
+      "key_final": true,
       "name": "Freeze the state file schema v1 as a public contract",
       "type": "docs",
       "priority": "P0",
@@ -2700,7 +2807,9 @@
       ]
     },
     {
-      "id": "T-052",
+      "id": "205db1ce-5337-8147-ae9c-08626c4fb960",
+      "number": 52,
+      "key_final": true,
       "name": "Snapshot schema v1 and its Codable types",
       "type": "feature",
       "priority": "P0",
@@ -2712,8 +2821,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-049",
-        "T-051"
+        "39c63c95-32e5-8193-a64b-4a3f9bcbd145",
+        "a181b228-bc53-8a33-83cb-a865cff60af5"
       ],
       "files": [
         "doc/snapshot-schema.md",
@@ -2749,7 +2858,9 @@
       ]
     },
     {
-      "id": "T-053",
+      "id": "f71e6894-00ff-8979-96b6-545d9f2833e1",
+      "number": 53,
+      "key_final": true,
       "name": "Conformance suite: data-driven case format and runner",
       "type": "test",
       "priority": "P0",
@@ -2761,7 +2872,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-052"
+        "205db1ce-5337-8147-ae9c-08626c4fb960"
       ],
       "files": [
         "tests/conformance/README.md",
@@ -2798,7 +2909,9 @@
       ]
     },
     {
-      "id": "T-054",
+      "id": "b8ad5aae-2ded-8d70-9dbf-120c632ebab3",
+      "number": 54,
+      "key_final": true,
       "name": "ASBCore: config loading, validation and set_config",
       "type": "feature",
       "priority": "P1",
@@ -2810,7 +2923,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-049"
+        "39c63c95-32e5-8193-a64b-4a3f9bcbd145"
       ],
       "files": [
         "Sources/ASBCore/Config.swift",
@@ -2846,7 +2959,9 @@
       ]
     },
     {
-      "id": "T-055",
+      "id": "5596c34e-aa62-888b-8506-dea363a2e514",
+      "number": 55,
+      "key_final": true,
       "name": "ASBCore: load state files leniently",
       "type": "feature",
       "priority": "P1",
@@ -2858,8 +2973,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-049",
-        "T-051"
+        "39c63c95-32e5-8193-a64b-4a3f9bcbd145",
+        "a181b228-bc53-8a33-83cb-a865cff60af5"
       ],
       "files": [
         "Sources/ASBCore/StateFile.swift",
@@ -2894,7 +3009,9 @@
       ]
     },
     {
-      "id": "T-056",
+      "id": "67354fef-6bcf-86ca-be2f-6eddea30b530",
+      "number": 56,
+      "key_final": true,
       "name": "ASBCore: ProcessInspector with a libproc implementation",
       "type": "feature",
       "priority": "P1",
@@ -2906,7 +3023,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-049"
+        "39c63c95-32e5-8193-a64b-4a3f9bcbd145"
       ],
       "files": [
         "Sources/ASBCore/Processes.swift",
@@ -2948,7 +3065,9 @@
       ]
     },
     {
-      "id": "T-057",
+      "id": "46920d03-dce0-8018-8c9d-15660e2bbc93",
+      "number": 57,
+      "key_final": true,
       "name": "ASBCore: check C1 liveness and dead files",
       "type": "feature",
       "priority": "P1",
@@ -2960,8 +3079,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-055",
-        "T-056"
+        "5596c34e-aa62-888b-8506-dea363a2e514",
+        "67354fef-6bcf-86ca-be2f-6eddea30b530"
       ],
       "files": [
         "Sources/ASBCore/Checks.swift",
@@ -2999,7 +3118,9 @@
       ]
     },
     {
-      "id": "T-058",
+      "id": "dcf13e69-d1c0-8b78-9d0a-295e7caeca23",
+      "number": 58,
+      "key_final": true,
       "name": "ASBCore: check C2 registry override and session names",
       "type": "feature",
       "priority": "P1",
@@ -3011,7 +3132,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-057"
+        "46920d03-dce0-8018-8c9d-15660e2bbc93"
       ],
       "files": [
         "Sources/ASBCore/Registry.swift",
@@ -3048,7 +3169,9 @@
       ]
     },
     {
-      "id": "T-059",
+      "id": "cc3bb31f-3351-8c0d-bd6b-b02c23c47ada",
+      "number": 59,
+      "key_final": true,
       "name": "ASBCore: transcript tail and check C3 interrupt",
       "type": "feature",
       "priority": "P1",
@@ -3060,7 +3183,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-057"
+        "46920d03-dce0-8018-8c9d-15660e2bbc93"
       ],
       "files": [
         "Sources/ASBCore/Transcript.swift",
@@ -3097,7 +3220,9 @@
       ]
     },
     {
-      "id": "T-060",
+      "id": "1478362d-1b2b-8e4e-862c-317ef98b41ea",
+      "number": 60,
+      "key_final": true,
       "name": "ASBCore: checks C4 approved tool and C5 staleness",
       "type": "feature",
       "priority": "P1",
@@ -3109,8 +3234,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-059",
-        "T-054"
+        "cc3bb31f-3351-8c0d-bd6b-b02c23c47ada",
+        "b8ad5aae-2ded-8d70-9dbf-120c632ebab3"
       ],
       "files": [
         "Sources/ASBCore/Checks.swift",
@@ -3146,7 +3271,9 @@
       ]
     },
     {
-      "id": "T-061",
+      "id": "8c5e2bf5-6d66-8eb6-be8a-b41351a5b4f8",
+      "number": 61,
+      "key_final": true,
       "name": "ASBCore: subagents state and session-type filters",
       "type": "feature",
       "priority": "P1",
@@ -3158,7 +3285,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-060"
+        "1478362d-1b2b-8e4e-862c-317ef98b41ea"
       ],
       "files": [
         "Sources/ASBCore/Checks.swift",
@@ -3195,7 +3322,9 @@
       ]
     },
     {
-      "id": "T-062",
+      "id": "d66ab171-b4ce-8177-ab81-5328dbb9add3",
+      "number": 62,
+      "key_final": true,
       "name": "ASBCore: project mutes",
       "type": "feature",
       "priority": "P1",
@@ -3207,8 +3336,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-054",
-        "T-055"
+        "b8ad5aae-2ded-8d70-9dbf-120c632ebab3",
+        "5596c34e-aa62-888b-8506-dea363a2e514"
       ],
       "files": [
         "Sources/ASBCore/Mutes.swift",
@@ -3244,7 +3373,9 @@
       ]
     },
     {
-      "id": "T-063",
+      "id": "c00dd7dc-8c18-8d36-8b94-59a73a7913f9",
+      "number": 63,
+      "key_final": true,
       "name": "ASBCore: themes and per-state overrides",
       "type": "feature",
       "priority": "P1",
@@ -3256,7 +3387,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-054"
+        "b8ad5aae-2ded-8d70-9dbf-120c632ebab3"
       ],
       "files": [
         "Sources/ASBCore/Themes.swift",
@@ -3291,7 +3422,9 @@
       ]
     },
     {
-      "id": "T-064",
+      "id": "20cda0ab-4f4c-80ce-8743-f0707459d9fe",
+      "number": 64,
+      "key_final": true,
       "name": "ASBCore: menu model (header, rows, labels)",
       "type": "feature",
       "priority": "P1",
@@ -3303,10 +3436,10 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-061",
-        "T-062",
-        "T-063",
-        "T-052"
+        "8c5e2bf5-6d66-8eb6-be8a-b41351a5b4f8",
+        "d66ab171-b4ce-8177-ab81-5328dbb9add3",
+        "c00dd7dc-8c18-8d36-8b94-59a73a7913f9",
+        "205db1ce-5337-8147-ae9c-08626c4fb960"
       ],
       "files": [
         "Sources/ASBCore/MenuModel.swift",
@@ -3348,7 +3481,9 @@
       ]
     },
     {
-      "id": "T-065",
+      "id": "0d1b1083-9845-8c30-8dc2-a05e67dec5f0",
+      "number": 65,
+      "key_final": true,
       "name": "asb snapshot --json on real inputs",
       "type": "feature",
       "priority": "P1",
@@ -3361,8 +3496,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-064",
-        "T-058"
+        "20cda0ab-4f4c-80ce-8743-f0707459d9fe",
+        "dcf13e69-d1c0-8b78-9d0a-295e7caeca23"
       ],
       "files": [
         "Sources/asb/Snapshot.swift",
@@ -3406,7 +3541,9 @@
       ]
     },
     {
-      "id": "T-066",
+      "id": "512ab331-d2fb-8161-9e85-222179ea31d0",
+      "number": 66,
+      "key_final": true,
       "name": "Conformance cases: checks and rows from the bats suite",
       "type": "test",
       "priority": "P1",
@@ -3418,8 +3555,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-065",
-        "T-053"
+        "0d1b1083-9845-8c30-8dc2-a05e67dec5f0",
+        "f71e6894-00ff-8979-96b6-545d9f2833e1"
       ],
       "files": [
         "tests/conformance/"
@@ -3453,7 +3590,9 @@
       ]
     },
     {
-      "id": "T-067",
+      "id": "9542e734-31e1-8fa7-b901-d0cdb120ad8f",
+      "number": 67,
+      "key_final": true,
       "name": "Conformance cases: mutes, filters, subagents and titles",
       "type": "test",
       "priority": "P1",
@@ -3465,8 +3604,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-065",
-        "T-053"
+        "0d1b1083-9845-8c30-8dc2-a05e67dec5f0",
+        "f71e6894-00ff-8979-96b6-545d9f2833e1"
       ],
       "files": [
         "tests/conformance/"
@@ -3500,7 +3639,9 @@
       ]
     },
     {
-      "id": "T-068",
+      "id": "4828b781-5c80-8182-8121-882e13d2de71",
+      "number": 68,
+      "key_final": true,
       "name": "asb swiftbar: render SwiftBar's menu format",
       "type": "feature",
       "priority": "P1",
@@ -3513,7 +3654,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-065"
+        "0d1b1083-9845-8c30-8dc2-a05e67dec5f0"
       ],
       "files": [
         "Sources/ASBCore/SwiftBarRenderer.swift",
@@ -3550,7 +3691,9 @@
       ]
     },
     {
-      "id": "T-069",
+      "id": "8177f81d-a786-8655-bbfd-6bacb16caf6d",
+      "number": 69,
+      "key_final": true,
       "name": "asb action: every menu action",
       "type": "feature",
       "priority": "P1",
@@ -3562,8 +3705,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-068",
-        "T-062"
+        "4828b781-5c80-8182-8121-882e13d2de71",
+        "d66ab171-b4ce-8177-ab81-5328dbb9add3"
       ],
       "files": [
         "Sources/asb/Action.swift",
@@ -3600,7 +3743,9 @@
       ]
     },
     {
-      "id": "T-070",
+      "id": "bf7147b9-667a-8b41-9941-4327943c877c",
+      "number": 70,
+      "key_final": true,
       "name": "Point the SwiftBar plugin at asb",
       "type": "refactor",
       "priority": "P1",
@@ -3612,8 +3757,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-068",
-        "T-069"
+        "4828b781-5c80-8182-8121-882e13d2de71",
+        "8177f81d-a786-8655-bbfd-6bacb16caf6d"
       ],
       "files": [
         "swiftbar/swiftbar-claudecode-minimal.5s.sh",
@@ -3645,7 +3790,9 @@
       ]
     },
     {
-      "id": "T-071",
+      "id": "7fa2332b-62a3-8375-b381-c043017b2c63",
+      "number": 71,
+      "key_final": true,
       "name": "asb hook: event handling",
       "type": "feature",
       "priority": "P1",
@@ -3657,8 +3804,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-055",
-        "T-054"
+        "5596c34e-aa62-888b-8506-dea363a2e514",
+        "b8ad5aae-2ded-8d70-9dbf-120c632ebab3"
       ],
       "files": [
         "Sources/asb/Hook.swift",
@@ -3695,7 +3842,9 @@
       ]
     },
     {
-      "id": "T-072",
+      "id": "2e6126c9-f7b4-8a9d-94f8-aa57a0d71e73",
+      "number": 72,
+      "key_final": true,
       "name": "asb hook: session metadata and backfill",
       "type": "feature",
       "priority": "P1",
@@ -3707,8 +3856,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-071",
-        "T-056"
+        "7fa2332b-62a3-8375-b381-c043017b2c63",
+        "67354fef-6bcf-86ca-be2f-6eddea30b530"
       ],
       "files": [
         "Sources/ASBCore/HookMetadata.swift",
@@ -3745,7 +3894,9 @@
       ]
     },
     {
-      "id": "T-073",
+      "id": "d1e104f5-d967-8030-a1fd-48a321fcff37",
+      "number": 73,
+      "key_final": true,
       "name": "asb hook: locking, ordering and refresh poke",
       "type": "feature",
       "priority": "P1",
@@ -3757,7 +3908,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-071"
+        "7fa2332b-62a3-8375-b381-c043017b2c63"
       ],
       "files": [
         "Sources/ASBCore/StateWriter.swift",
@@ -3794,7 +3945,9 @@
       ]
     },
     {
-      "id": "T-074",
+      "id": "fb8009e1-0734-8100-8a4e-a0a26d27fd52",
+      "number": 74,
+      "key_final": true,
       "name": "Run the hook bats suite against asb hook, and measure it",
       "type": "test",
       "priority": "P1",
@@ -3807,8 +3960,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-072",
-        "T-073"
+        "2e6126c9-f7b4-8a9d-94f8-aa57a0d71e73",
+        "d1e104f5-d967-8030-a1fd-48a321fcff37"
       ],
       "files": [
         "tests/test_helper.bash",
@@ -3844,7 +3997,9 @@
       ]
     },
     {
-      "id": "T-075",
+      "id": "e90d9d73-79a2-8fa6-838c-552c3e1dd57f",
+      "number": 75,
+      "key_final": true,
       "name": "asb install and asb uninstall",
       "type": "feature",
       "priority": "P1",
@@ -3857,7 +4012,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-074"
+        "fb8009e1-0734-8100-8a4e-a0a26d27fd52"
       ],
       "files": [
         "Sources/asb/Install.swift",
@@ -3894,7 +4049,9 @@
       ]
     },
     {
-      "id": "T-076",
+      "id": "45775a89-266b-8050-a872-c394d346d069",
+      "number": 76,
+      "key_final": true,
       "name": "Rename paths and names to agentic-status-bar",
       "type": "refactor",
       "priority": "P1",
@@ -3906,7 +4063,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-075"
+        "e90d9d73-79a2-8fa6-838c-552c3e1dd57f"
       ],
       "files": [
         "Sources/ASBCore/Paths.swift",
@@ -3948,7 +4105,9 @@
       ]
     },
     {
-      "id": "T-077",
+      "id": "3cff1388-3716-899c-87c6-3405a0563cab",
+      "number": 77,
+      "key_final": true,
       "name": "Remove the shell hook, jq code and install scripts",
       "type": "refactor",
       "priority": "P1",
@@ -3960,10 +4119,10 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-076",
-        "T-070",
-        "T-066",
-        "T-067"
+        "45775a89-266b-8050-a872-c394d346d069",
+        "bf7147b9-667a-8b41-9941-4327943c877c",
+        "512ab331-d2fb-8161-9e85-222179ea31d0",
+        "9542e734-31e1-8fa7-b901-d0cdb120ad8f"
       ],
       "files": [
         "hooks/state-hook.sh",
@@ -4012,7 +4171,9 @@
       ]
     },
     {
-      "id": "T-078",
+      "id": "7ab63922-f1f1-8ad3-8f5b-8d4b02506760",
+      "number": 78,
+      "key_final": true,
       "name": "Rename the GitHub repo to agentic-status-bar and update docs",
       "type": "docs",
       "priority": "P2",
@@ -4024,7 +4185,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-076"
+        "45775a89-266b-8050-a872-c394d346d069"
       ],
       "files": [
         "README.md",
@@ -4062,7 +4223,9 @@
       ]
     },
     {
-      "id": "T-079",
+      "id": "27435fb1-3415-81d2-99a6-38b40bcd2f55",
+      "number": 79,
+      "key_final": true,
       "name": "macOS app project: AgenticStatusBar target",
       "type": "infra",
       "priority": "P1",
@@ -4074,7 +4237,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-065"
+        "0d1b1083-9845-8c30-8dc2-a05e67dec5f0"
       ],
       "files": [
         "App/project.yml",
@@ -4115,7 +4278,9 @@
       ]
     },
     {
-      "id": "T-080",
+      "id": "ec68d46e-022e-8df1-b83a-acebc3fe4d33",
+      "number": 80,
+      "key_final": true,
       "name": "App: session store with file watching",
       "type": "feature",
       "priority": "P1",
@@ -4127,7 +4292,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-079"
+        "27435fb1-3415-81d2-99a6-38b40bcd2f55"
       ],
       "files": [
         "App/Sources/SessionStore.swift",
@@ -4162,7 +4327,9 @@
       ]
     },
     {
-      "id": "T-081",
+      "id": "ccba4905-4002-8c1d-9f55-728e91299bd9",
+      "number": 81,
+      "key_final": true,
       "name": "App: colored status item with count",
       "type": "feature",
       "priority": "P1",
@@ -4174,7 +4341,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-080"
+        "ec68d46e-022e-8df1-b83a-acebc3fe4d33"
       ],
       "files": [
         "App/Sources/StatusItemController.swift"
@@ -4208,7 +4375,9 @@
       ]
     },
     {
-      "id": "T-082",
+      "id": "5bf0cd57-e3af-85b5-a5ab-d3e808520e8c",
+      "number": 82,
+      "key_final": true,
       "name": "App: session rows popover",
       "type": "feature",
       "priority": "P1",
@@ -4220,7 +4389,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-081"
+        "ccba4905-4002-8c1d-9f55-728e91299bd9"
       ],
       "files": [
         "App/Sources/PopoverView.swift",
@@ -4256,7 +4425,9 @@
       ]
     },
     {
-      "id": "T-083",
+      "id": "ade45182-f3f2-8f0a-b755-4741bb19502d",
+      "number": 83,
+      "key_final": true,
       "name": "App: row actions and Unmute all",
       "type": "feature",
       "priority": "P1",
@@ -4268,8 +4439,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-082",
-        "T-069"
+        "5bf0cd57-e3af-85b5-a5ab-d3e808520e8c",
+        "8177f81d-a786-8655-bbfd-6bacb16caf6d"
       ],
       "files": [
         "App/Sources/SessionRow.swift",
@@ -4304,7 +4475,9 @@
       ]
     },
     {
-      "id": "T-084",
+      "id": "c1c51eda-f847-851a-b1df-cb22889c3ad6",
+      "number": 84,
+      "key_final": true,
       "name": "App: Settings window",
       "type": "feature",
       "priority": "P2",
@@ -4316,7 +4489,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-082"
+        "5bf0cd57-e3af-85b5-a5ab-d3e808520e8c"
       ],
       "files": [
         "App/Sources/SettingsView.swift",
@@ -4351,7 +4524,9 @@
       ]
     },
     {
-      "id": "T-085",
+      "id": "ff19ae84-18b5-85f0-ba82-0ba08405a243",
+      "number": 85,
+      "key_final": true,
       "name": "App: start at login with SMAppService",
       "type": "feature",
       "priority": "P2",
@@ -4363,7 +4538,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-084"
+        "c1c51eda-f847-851a-b1df-cb22889c3ad6"
       ],
       "files": [
         "App/Sources/LoginItem.swift",
@@ -4398,7 +4573,9 @@
       ]
     },
     {
-      "id": "T-086",
+      "id": "91c21548-f1ae-89d5-ae12-09741bc9af19",
+      "number": 86,
+      "key_final": true,
       "name": "App: first-run hook install and the stable asb copy",
       "type": "feature",
       "priority": "P1",
@@ -4411,8 +4588,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-079",
-        "T-075"
+        "27435fb1-3415-81d2-99a6-38b40bcd2f55",
+        "e90d9d73-79a2-8fa6-838c-552c3e1dd57f"
       ],
       "files": [
         "App/Sources/HookInstaller.swift",
@@ -4454,7 +4631,9 @@
       ]
     },
     {
-      "id": "T-087",
+      "id": "2d0214c4-0c1f-8ce2-a747-e26b807bb21c",
+      "number": 87,
+      "key_final": true,
       "name": "App: notifications when a session waits on you",
       "type": "feature",
       "priority": "P2",
@@ -4467,7 +4646,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-080"
+        "ec68d46e-022e-8df1-b83a-acebc3fe4d33"
       ],
       "files": [
         "App/Sources/Notifier.swift",
@@ -4503,7 +4682,9 @@
       ]
     },
     {
-      "id": "T-088",
+      "id": "f9d2e69c-e4dd-8140-9786-eaa2998e1796",
+      "number": 88,
+      "key_final": true,
       "name": "App: notification settings",
       "type": "feature",
       "priority": "P2",
@@ -4516,8 +4697,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-087",
-        "T-084"
+        "2d0214c4-0c1f-8ce2-a747-e26b807bb21c",
+        "c1c51eda-f847-851a-b1df-cb22889c3ad6"
       ],
       "files": [
         "App/Sources/SettingsView.swift",
@@ -4554,7 +4735,9 @@
       ]
     },
     {
-      "id": "T-089",
+      "id": "f081d8fb-6431-82dc-a74c-92b3aca49c7d",
+      "number": 89,
+      "key_final": true,
       "name": "App: view model and row tests",
       "type": "test",
       "priority": "P2",
@@ -4566,8 +4749,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-083",
-        "T-087"
+        "ade45182-f3f2-8f0a-b755-4741bb19502d",
+        "2d0214c4-0c1f-8ce2-a747-e26b807bb21c"
       ],
       "files": [
         "App/Tests/",
@@ -4603,7 +4786,9 @@
       ]
     },
     {
-      "id": "T-090",
+      "id": "0a29c2e0-5151-83df-bc3c-a836d175a80e",
+      "number": 90,
+      "key_final": true,
       "name": "Release: Developer ID signing and notarization in CI",
       "type": "infra",
       "priority": "P2",
@@ -4615,7 +4800,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-079"
+        "27435fb1-3415-81d2-99a6-38b40bcd2f55"
       ],
       "files": [
         ".github/workflows/release.yml",
@@ -4661,7 +4846,9 @@
       ]
     },
     {
-      "id": "T-091",
+      "id": "7cd35059-8947-8dba-8433-edc225c1b4d1",
+      "number": 91,
+      "key_final": true,
       "name": "Release: Sparkle updates and GitHub Releases",
       "type": "feature",
       "priority": "P2",
@@ -4673,7 +4860,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-090"
+        "0a29c2e0-5151-83df-bc3c-a836d175a80e"
       ],
       "files": [
         "App/project.yml",
@@ -4724,7 +4911,9 @@
       ]
     },
     {
-      "id": "T-092",
+      "id": "da0e379e-2d60-8202-a5a5-542a59122838",
+      "number": 92,
+      "key_final": true,
       "name": "Remove the SwiftBar plugin, the remaining shell and bats",
       "type": "refactor",
       "priority": "P2",
@@ -4736,12 +4925,12 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-083",
-        "T-084",
-        "T-085",
-        "T-086",
-        "T-087",
-        "T-077"
+        "ade45182-f3f2-8f0a-b755-4741bb19502d",
+        "c1c51eda-f847-851a-b1df-cb22889c3ad6",
+        "ff19ae84-18b5-85f0-ba82-0ba08405a243",
+        "91c21548-f1ae-89d5-ae12-09741bc9af19",
+        "2d0214c4-0c1f-8ce2-a747-e26b807bb21c",
+        "3cff1388-3716-899c-87c6-3405a0563cab"
       ],
       "files": [
         "swiftbar/",
@@ -4788,7 +4977,9 @@
       ]
     },
     {
-      "id": "T-093",
+      "id": "a8d12e5d-91ec-8967-98b9-526d92e2e28c",
+      "number": 93,
+      "key_final": true,
       "name": "Docs: README, PRD and CONTRIBUTING for the app",
       "type": "docs",
       "priority": "P2",
@@ -4800,7 +4991,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-092"
+        "da0e379e-2d60-8202-a5a5-542a59122838"
       ],
       "files": [
         "README.md",
@@ -4840,7 +5031,9 @@
       ]
     },
     {
-      "id": "T-094",
+      "id": "fa67197c-1837-8720-8d1c-17ecc28b6cf1",
+      "number": 94,
+      "key_final": true,
       "name": "Allow Swift and Xcode build commands without prompts",
       "type": "infra",
       "priority": "P0",
@@ -4881,7 +5074,9 @@
       ]
     },
     {
-      "id": "T-095",
+      "id": "b90f45c7-4a95-8482-bffd-8e572d28d25a",
+      "number": 95,
+      "key_final": true,
       "name": "Fewer permission prompts: test summary and allowlist",
       "type": "infra",
       "priority": "P0",
@@ -4926,7 +5121,9 @@
       ]
     },
     {
-      "id": "T-096",
+      "id": "94af7a58-5e0e-862b-b892-f44d0f37e574",
+      "number": 96,
+      "key_final": true,
       "name": "Hook: newer-wins compares event start times; subagent events always merge",
       "type": "bugfix",
       "priority": "P0",
@@ -4973,7 +5170,9 @@
       ]
     },
     {
-      "id": "T-097",
+      "id": "f39e3908-3d59-85d9-a531-e709044b9a75",
+      "number": 97,
+      "key_final": true,
       "name": "Checks: a missed Stop doesn't hide running subagents",
       "type": "bugfix",
       "priority": "P0",
@@ -5019,7 +5218,9 @@
       ]
     },
     {
-      "id": "T-098",
+      "id": "6eb593ed-4f99-82b6-a38f-ab8279aca259",
+      "number": 98,
+      "key_final": true,
       "name": "Hook: track background subagents from background_tasks",
       "type": "bugfix",
       "priority": "P0",
@@ -5065,7 +5266,9 @@
       ]
     },
     {
-      "id": "T-099",
+      "id": "8b71e857-e33b-8339-b03d-b600544d1560",
+      "number": 99,
+      "key_final": true,
       "name": "App: Quit button in the session list",
       "type": "feature",
       "priority": "P1",
@@ -5110,7 +5313,9 @@
       ]
     },
     {
-      "id": "T-100",
+      "id": "5cca8a7f-cc02-8a25-b16b-0100f4d98c2b",
+      "number": 100,
+      "key_final": true,
       "name": "App: app icon (logo)",
       "type": "feature",
       "priority": "P1",
@@ -5159,7 +5364,9 @@
       ]
     },
     {
-      "id": "T-101",
+      "id": "d056366c-7780-8ff2-8248-fb8cb7f81fa1",
+      "number": 101,
+      "key_final": true,
       "name": "App: About window",
       "type": "feature",
       "priority": "P1",
@@ -5171,7 +5378,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-100"
+        "5cca8a7f-cc02-8a25-b16b-0100f4d98c2b"
       ],
       "files": [
         "App/Sources/PopoverView.swift",
@@ -5208,7 +5415,9 @@
       ]
     },
     {
-      "id": "T-102",
+      "id": "254a376b-3758-8d1c-a2e5-598c91ab972e",
+      "number": 102,
+      "key_final": true,
       "name": "App: tidy the Settings window and fit each tab without scrolling",
       "type": "polish",
       "priority": "P1",
@@ -5254,7 +5463,9 @@
       ]
     },
     {
-      "id": "T-103",
+      "id": "9e235b1d-5d77-8234-8643-a9e883a71c31",
+      "number": 103,
+      "key_final": true,
       "name": "App: app menu while a window is open",
       "type": "feature",
       "priority": "P1",
@@ -5266,7 +5477,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-101"
+        "d056366c-7780-8ff2-8248-fb8cb7f81fa1"
       ],
       "files": [
         "App/Sources/AppDelegate.swift",
@@ -5304,7 +5515,9 @@
       ]
     },
     {
-      "id": "T-104",
+      "id": "598bd032-c001-8578-b402-2fca735b33b4",
+      "number": 104,
+      "key_final": true,
       "name": "App: pick symbols and colors from a set instead of typing",
       "type": "feature",
       "priority": "P1",
@@ -5316,7 +5529,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-102"
+        "254a376b-3758-8d1c-a2e5-598c91ab972e"
       ],
       "files": [
         "App/Sources/SettingsView.swift",
@@ -5352,7 +5565,9 @@
       ]
     },
     {
-      "id": "T-105",
+      "id": "e57fd0f4-94b9-8229-b019-a5973f0cce3f",
+      "number": 105,
+      "key_final": true,
       "name": "App: in-app Help",
       "type": "feature",
       "priority": "P1",
@@ -5407,7 +5622,9 @@
       ]
     },
     {
-      "id": "T-106",
+      "id": "70ac7435-7da6-8d94-af09-b4d98bbb1dbe",
+      "number": 106,
+      "key_final": true,
       "name": "Release: Homebrew cask in a tap",
       "type": "infra",
       "priority": "P2",
@@ -5419,8 +5636,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-091",
-        "T-112"
+        "7cd35059-8947-8dba-8433-edc225c1b4d1",
+        "e5a6caa3-ec4d-8deb-a512-976ca00acbd4"
       ],
       "files": [
         ".github/workflows/release.yml",
@@ -5459,7 +5676,9 @@
       ]
     },
     {
-      "id": "T-107",
+      "id": "0cc850ad-122c-832d-a844-3bd580a92909",
+      "number": 107,
+      "key_final": true,
       "name": "Release: transfer the repository to the solo-swe organization",
       "type": "infra",
       "priority": "P1",
@@ -5503,7 +5722,9 @@
       ]
     },
     {
-      "id": "T-108",
+      "id": "9367a333-e6f7-8064-ba0f-aa6106e5aec5",
+      "number": 108,
+      "key_final": true,
       "name": "Release: reconnect the clone and check secrets and CI after the move",
       "type": "infra",
       "priority": "P1",
@@ -5515,7 +5736,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-107"
+        "0cc850ad-122c-832d-a844-3bd580a92909"
       ],
       "files": [],
       "created_at": "2026-10-27T05:14:16Z",
@@ -5544,7 +5765,9 @@
       ]
     },
     {
-      "id": "T-109",
+      "id": "85b6aa84-4dfa-8bc5-83d8-0b021d899731",
+      "number": 109,
+      "key_final": true,
       "name": "Release: point the app and docs at solo-swe/agentic-status-bar",
       "type": "refactor",
       "priority": "P1",
@@ -5556,7 +5779,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-108"
+        "9367a333-e6f7-8064-ba0f-aa6106e5aec5"
       ],
       "files": [
         "App/project.yml",
@@ -5598,7 +5821,9 @@
       ]
     },
     {
-      "id": "T-110",
+      "id": "11d6de66-dcca-84a8-befb-3825a423de69",
+      "number": 110,
+      "key_final": true,
       "name": "Release: scan the git history before going public",
       "type": "infra",
       "priority": "P1",
@@ -5636,7 +5861,9 @@
       ]
     },
     {
-      "id": "T-111",
+      "id": "ca5b263a-adbb-8a7e-87f0-3d92a0331a47",
+      "number": 111,
+      "key_final": true,
       "name": "Release: make the repository public",
       "type": "infra",
       "priority": "P1",
@@ -5648,8 +5875,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-109",
-        "T-110"
+        "85b6aa84-4dfa-8bc5-83d8-0b021d899731",
+        "11d6de66-dcca-84a8-befb-3825a423de69"
       ],
       "files": [],
       "created_at": "2026-10-27T05:14:16Z",
@@ -5683,7 +5910,9 @@
       ]
     },
     {
-      "id": "T-112",
+      "id": "e5a6caa3-ec4d-8deb-a512-976ca00acbd4",
+      "number": 112,
+      "key_final": true,
       "name": "Release: v0.2.1, the first public release",
       "type": "infra",
       "priority": "P1",
@@ -5695,7 +5924,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-111"
+        "ca5b263a-adbb-8a7e-87f0-3d92a0331a47"
       ],
       "files": [
         "Sources/ASBCore/Version.swift",
@@ -5731,7 +5960,9 @@
       ]
     },
     {
-      "id": "T-113",
+      "id": "08051049-aff1-8485-bbee-60f0cd2af30d",
+      "number": 113,
+      "key_final": true,
       "name": "Docs: one release guide, doc/RELEASING.md",
       "type": "docs",
       "priority": "P1",
@@ -5743,7 +5974,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-106"
+        "70ac7435-7da6-8d94-af09-b4d98bbb1dbe"
       ],
       "files": [
         "doc/RELEASING.md",
@@ -5781,7 +6012,9 @@
       ]
     },
     {
-      "id": "T-114",
+      "id": "7b727371-7967-8cf1-9ec0-b7d4d26fe1b9",
+      "number": 114,
+      "key_final": true,
       "name": "CI: move actions off Node 20",
       "type": "infra",
       "priority": "P2",
@@ -5828,7 +6061,9 @@
       ]
     },
     {
-      "id": "T-115",
+      "id": "31496bdf-15ac-8078-8fb2-90c85b3f5582",
+      "number": 115,
+      "key_final": true,
       "name": "Proposal: support more coding agents than Claude Code",
       "type": "docs",
       "priority": "P2",
@@ -5881,7 +6116,9 @@
       "sprint": "Proposals review"
     },
     {
-      "id": "T-116",
+      "id": "85a6821a-379a-83eb-857f-9b735ff6f31c",
+      "number": 116,
+      "key_final": true,
       "name": "Proposal: focus sessions in more terminals and apps",
       "type": "docs",
       "priority": "P2",
@@ -5934,7 +6171,9 @@
       "sprint": "Proposals review"
     },
     {
-      "id": "T-117",
+      "id": "320398fe-6b21-8d25-9f89-74226fda5032",
+      "number": 117,
+      "key_final": true,
       "name": "Docs: show the Homebrew tap and trust commands in the README",
       "type": "docs",
       "priority": "P1",
@@ -5980,7 +6219,9 @@
       ]
     },
     {
-      "id": "T-118",
+      "id": "ad544bd2-0756-851e-a1a7-b7a58fda9464",
+      "number": 118,
+      "key_final": true,
       "name": "Debug option: log raw hook payloads",
       "type": "feature",
       "priority": "P1",
@@ -6030,7 +6271,9 @@
       ]
     },
     {
-      "id": "T-119",
+      "id": "95c002ba-a2dd-82f8-b4fc-c75be383bc14",
+      "number": 119,
+      "key_final": true,
       "name": "Spike: capture hook payloads when a subagent asks for permission",
       "type": "test",
       "priority": "P1",
@@ -6042,7 +6285,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-118"
+        "ad544bd2-0756-851e-a1a7-b7a58fda9464"
       ],
       "files": [
         "tests/fixtures/README.md",
@@ -6082,7 +6325,9 @@
       ]
     },
     {
-      "id": "T-120",
+      "id": "fa0fb963-becf-8eeb-84d6-9f0f4d292a84",
+      "number": 120,
+      "key_final": true,
       "name": "Fix: a subagent waiting on input shows as waiting",
       "type": "bugfix",
       "priority": "P1",
@@ -6094,7 +6339,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-119"
+        "95c002ba-a2dd-82f8-b4fc-c75be383bc14"
       ],
       "files": [
         "Sources/ASBCore/HookEvents.swift",
@@ -6159,7 +6404,9 @@
       ]
     },
     {
-      "id": "T-121",
+      "id": "489e5d41-308a-87ba-ae48-f98efc0ab954",
+      "number": 121,
+      "key_final": true,
       "name": "Fix: Help menu says Help isn't available",
       "type": "bugfix",
       "priority": "P1",
@@ -6240,7 +6487,9 @@
       ]
     },
     {
-      "id": "T-122",
+      "id": "f36f5c56-0924-8f98-97fa-463bba7bd48d",
+      "number": 122,
+      "key_final": true,
       "name": "App: Esc closes the Help and Settings windows",
       "type": "polish",
       "priority": "P2",
@@ -6286,7 +6535,9 @@
       ]
     },
     {
-      "id": "T-123",
+      "id": "7b4dcf4f-b0dd-823a-bf4c-24b1f8763dcf",
+      "number": 123,
+      "key_final": true,
       "name": "Release: v0.2.2",
       "type": "infra",
       "priority": "P1",
@@ -6346,7 +6597,9 @@
       ]
     },
     {
-      "id": "T-124",
+      "id": "513807d5-d493-8f4a-a1f8-13a8e4f27d23",
+      "number": 124,
+      "key_final": true,
       "name": "Docs: social media preview image for the repository",
       "type": "docs",
       "priority": "P2",
@@ -6406,7 +6659,9 @@
       ]
     },
     {
-      "id": "T-125",
+      "id": "ae015c80-b4a1-898f-ac3a-674e2cf91e05",
+      "number": 125,
+      "key_final": true,
       "name": "Fix: waiting lingers after a permission is approved",
       "type": "bugfix",
       "priority": "P1",
@@ -6457,7 +6712,9 @@
       ]
     },
     {
-      "id": "T-126",
+      "id": "bf1c2036-e159-890d-900e-35356753c466",
+      "number": 126,
+      "key_final": true,
       "name": "Proposal: an animated desktop companion outside the menu bar",
       "type": "docs",
       "priority": "P2",
@@ -6521,7 +6778,9 @@
       ]
     },
     {
-      "id": "T-127",
+      "id": "c25617a0-2086-8503-a77a-3ae477004baf",
+      "number": 127,
+      "key_final": true,
       "name": "Companion: config keys",
       "type": "feature",
       "priority": "P2",
@@ -6568,7 +6827,9 @@
       ]
     },
     {
-      "id": "T-128",
+      "id": "c5d8499f-87a5-8a61-9302-c484525ed610",
+      "number": 128,
+      "key_final": true,
       "name": "Companion: the floating panel in its corner",
       "type": "feature",
       "priority": "P2",
@@ -6581,7 +6842,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-127"
+        "c25617a0-2086-8503-a77a-3ae477004baf"
       ],
       "files": [
         "App/Sources/CompanionWindow.swift",
@@ -6618,7 +6879,9 @@
       ]
     },
     {
-      "id": "T-129",
+      "id": "829e147f-3915-884a-8efa-33709ea024d9",
+      "number": 129,
+      "key_final": true,
       "name": "Companion: stick-figure rig and poses",
       "type": "feature",
       "priority": "P2",
@@ -6631,7 +6894,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-128"
+        "c5d8499f-87a5-8a61-9302-c484525ed610"
       ],
       "files": [
         "App/Sources/Companion/StickFigureLayer.swift",
@@ -6668,7 +6931,9 @@
       ]
     },
     {
-      "id": "T-130",
+      "id": "4bc3eae2-d9b7-8922-9997-db013974e6dc",
+      "number": 130,
+      "key_final": true,
       "name": "Companion: walk cycle",
       "type": "feature",
       "priority": "P2",
@@ -6681,7 +6946,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-129"
+        "829e147f-3915-884a-8efa-33709ea024d9"
       ],
       "files": [
         "App/Sources/Companion/Moves.swift",
@@ -6717,7 +6982,9 @@
       ]
     },
     {
-      "id": "T-131",
+      "id": "80286776-af57-8e59-813b-8ae1084ddfa6",
+      "number": 131,
+      "key_final": true,
       "name": "Companion: weight lifting and push-ups",
       "type": "feature",
       "priority": "P2",
@@ -6730,7 +6997,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-129"
+        "829e147f-3915-884a-8efa-33709ea024d9"
       ],
       "files": [
         "App/Sources/Companion/Moves.swift",
@@ -6767,7 +7034,9 @@
       ]
     },
     {
-      "id": "T-132",
+      "id": "13af3ae0-448d-8130-b3d4-ac0e6172c723",
+      "number": 132,
+      "key_final": true,
       "name": "Companion: jumping jacks and pull-ups",
       "type": "feature",
       "priority": "P2",
@@ -6780,7 +7049,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-129"
+        "829e147f-3915-884a-8efa-33709ea024d9"
       ],
       "files": [
         "App/Sources/Companion/Moves.swift",
@@ -6817,7 +7086,9 @@
       ]
     },
     {
-      "id": "T-133",
+      "id": "52eae135-933c-8898-996e-29bc88b0e79b",
+      "number": 133,
+      "key_final": true,
       "name": "Companion: wave with a speech bubble",
       "type": "feature",
       "priority": "P2",
@@ -6830,7 +7101,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-129"
+        "829e147f-3915-884a-8efa-33709ea024d9"
       ],
       "files": [
         "App/Sources/Companion/Moves.swift",
@@ -6867,7 +7138,9 @@
       ]
     },
     {
-      "id": "T-134",
+      "id": "01e05e07-284d-8339-b799-18c8cfa2c131",
+      "number": 134,
+      "key_final": true,
       "name": "Companion: the bed, sleeping and sitting",
       "type": "feature",
       "priority": "P2",
@@ -6880,7 +7153,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-129"
+        "829e147f-3915-884a-8efa-33709ea024d9"
       ],
       "files": [
         "App/Sources/Companion/Moves.swift",
@@ -6917,7 +7190,9 @@
       ]
     },
     {
-      "id": "T-135",
+      "id": "09771823-da4d-8685-8777-6f084e4e7d77",
+      "number": 135,
+      "key_final": true,
       "name": "Companion: scene controller and the calm busy routine",
       "type": "feature",
       "priority": "P2",
@@ -6930,11 +7205,11 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-130",
-        "T-131",
-        "T-132",
-        "T-133",
-        "T-134"
+        "4bc3eae2-d9b7-8922-9997-db013974e6dc",
+        "80286776-af57-8e59-813b-8ae1084ddfa6",
+        "13af3ae0-448d-8130-b3d4-ac0e6172c723",
+        "52eae135-933c-8898-996e-29bc88b0e79b",
+        "01e05e07-284d-8339-b799-18c8cfa2c131"
       ],
       "files": [
         "App/Sources/Companion/CompanionScene.swift",
@@ -6985,7 +7260,9 @@
       ]
     },
     {
-      "id": "T-136",
+      "id": "53ac9de1-bd57-80b4-b0e9-9534f9cce4ce",
+      "number": 136,
+      "key_final": true,
       "name": "Companion: subagents, uncertain, muted and warning",
       "type": "feature",
       "priority": "P3",
@@ -6998,7 +7275,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-135"
+        "09771823-da4d-8685-8777-6f084e4e7d77"
       ],
       "files": [
         "App/Sources/Companion/CompanionScene.swift",
@@ -7042,7 +7319,9 @@
       ]
     },
     {
-      "id": "T-137",
+      "id": "a645caba-7a6e-82ee-96ea-13208060ee6a",
+      "number": 137,
+      "key_final": true,
       "name": "Companion: energy rules and measurement",
       "type": "feature",
       "priority": "P2",
@@ -7055,7 +7334,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-135"
+        "09771823-da4d-8685-8777-6f084e4e7d77"
       ],
       "files": [
         "App/Sources/Companion/CompanionController.swift",
@@ -7099,7 +7378,9 @@
       ]
     },
     {
-      "id": "T-138",
+      "id": "59615eda-add4-86fe-9231-bab2ae713a2e",
+      "number": 138,
+      "key_final": true,
       "name": "Companion: click, drag to a corner, and right-click menu",
       "type": "feature",
       "priority": "P3",
@@ -7112,7 +7393,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-135"
+        "09771823-da4d-8685-8777-6f084e4e7d77"
       ],
       "files": [
         "App/Sources/CompanionWindow.swift",
@@ -7155,7 +7436,9 @@
       ]
     },
     {
-      "id": "T-139",
+      "id": "8f067cac-a042-8e7d-8de9-31a79ced5626",
+      "number": 139,
+      "key_final": true,
       "name": "Companion: Settings section, Help and README",
       "type": "feature",
       "priority": "P2",
@@ -7168,8 +7451,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-127",
-        "T-135"
+        "c25617a0-2086-8503-a77a-3ae477004baf",
+        "09771823-da4d-8685-8777-6f084e4e7d77"
       ],
       "files": [
         "App/Sources/SettingsView.swift",
@@ -7215,7 +7498,9 @@
       ]
     },
     {
-      "id": "T-140",
+      "id": "1a327e94-f5b3-8554-b818-521a45af1742",
+      "number": 140,
+      "key_final": true,
       "name": "Companion: full-screen, Stage Manager and multi-display check",
       "type": "test",
       "priority": "P2",
@@ -7228,9 +7513,9 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-137",
-        "T-138",
-        "T-139"
+        "a645caba-7a6e-82ee-96ea-13208060ee6a",
+        "59615eda-add4-86fe-9231-bab2ae713a2e",
+        "8f067cac-a042-8e7d-8de9-31a79ced5626"
       ],
       "files": [
         "App/Sources/CompanionWindow.swift",
@@ -7290,7 +7575,9 @@
       ]
     },
     {
-      "id": "T-141",
+      "id": "64e9709b-4ff3-8623-b43b-23ef3b661dc2",
+      "number": 141,
+      "key_final": true,
       "name": "Release: v0.3.0",
       "type": "infra",
       "priority": "P1",
@@ -7363,7 +7650,9 @@
       "completed_by": "claude:6baf63b2"
     },
     {
-      "id": "T-142",
+      "id": "de74aba4-4192-846b-8591-d412ec2b05d8",
+      "number": 142,
+      "key_final": true,
       "name": "Comments: clean up Sources/ASBCore",
       "type": "refactor",
       "priority": "P2",
@@ -7407,7 +7696,9 @@
       ]
     },
     {
-      "id": "T-143",
+      "id": "840a1c7a-dc23-8187-a04a-d6421b0701b3",
+      "number": 143,
+      "key_final": true,
       "name": "Comments: clean up Sources/asb and scripts/*.swift",
       "type": "refactor",
       "priority": "P2",
@@ -7455,7 +7746,9 @@
       ]
     },
     {
-      "id": "T-144",
+      "id": "fae99703-df6f-8530-8525-55552ca08370",
+      "number": 144,
+      "key_final": true,
       "name": "Comments: clean up App/Sources (except the companion)",
       "type": "refactor",
       "priority": "P2",
@@ -7499,7 +7792,9 @@
       ]
     },
     {
-      "id": "T-145",
+      "id": "ceb223eb-c9d7-87f9-acac-58b46b53910e",
+      "number": 145,
+      "key_final": true,
       "name": "Comments: clean up the companion",
       "type": "refactor",
       "priority": "P2",
@@ -7545,7 +7840,9 @@
       ]
     },
     {
-      "id": "T-146",
+      "id": "daaf6b25-59da-87c6-9f24-1c7b0a6e04dd",
+      "number": 146,
+      "key_final": true,
       "name": "Comments: clean up the tests",
       "type": "refactor",
       "priority": "P2",
@@ -7591,7 +7888,9 @@
       ]
     },
     {
-      "id": "T-147",
+      "id": "325063af-c04f-8df8-86d1-d78d525e6092",
+      "number": 147,
+      "key_final": true,
       "name": "Coverage: measure ASBCore and asb line coverage",
       "type": "infra",
       "priority": "P2",
@@ -7603,7 +7902,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-154"
+        "45372dc3-88fe-8750-b4b1-1958715025ec"
       ],
       "files": [
         "CONTRIBUTING.md",
@@ -7641,7 +7940,9 @@
       ]
     },
     {
-      "id": "T-148",
+      "id": "7a168bbf-259f-8e61-a756-76757ec89508",
+      "number": 148,
+      "key_final": true,
       "name": "Coverage: raise ASBCore and asb to 99%",
       "type": "test",
       "priority": "P2",
@@ -7653,7 +7954,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-156"
+        "b38c65c6-881d-82d5-97fe-17502f222016"
       ],
       "files": [
         "tests/ASBCoreTests/",
@@ -7698,7 +7999,9 @@
       "completed_by": "claude:5f67a194"
     },
     {
-      "id": "T-149",
+      "id": "3d4c2286-636c-8b10-9351-574a71f27936",
+      "number": 149,
+      "key_final": true,
       "name": "Coverage: 99% gate in CI",
       "type": "infra",
       "priority": "P2",
@@ -7710,7 +8013,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-148"
+        "7a168bbf-259f-8e61-a756-76757ec89508"
       ],
       "files": [
         ".github/workflows/ci.yml",
@@ -7747,7 +8050,9 @@
       ]
     },
     {
-      "id": "T-150",
+      "id": "10a419c2-f2c6-81e7-9ea2-c156955d7c92",
+      "number": 150,
+      "key_final": true,
       "name": "Skill: check a release without permission prompts",
       "type": "infra",
       "priority": "P3",
@@ -7795,7 +8100,9 @@
       ]
     },
     {
-      "id": "T-151",
+      "id": "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4",
+      "number": 151,
+      "key_final": true,
       "name": "Spike: capture background tasks for a \"waiting on background work\" state",
       "type": "test",
       "priority": "P2",
@@ -7847,7 +8154,9 @@
       "completed_by": "claude:d7ddfe3a"
     },
     {
-      "id": "T-152",
+      "id": "03049e66-de12-832f-ac2c-7f70e5751a0d",
+      "number": 152,
+      "key_final": true,
       "name": "Tooling: pin the tools with mise and Xcode with .xcode-version",
       "type": "infra",
       "priority": "P1",
@@ -7896,7 +8205,9 @@
       ]
     },
     {
-      "id": "T-153",
+      "id": "278a60f1-688d-8c3d-9460-be06afbe9dc1",
+      "number": 153,
+      "key_final": true,
       "name": "Tooling: turn the check scripts into mise file tasks",
       "type": "refactor",
       "priority": "P1",
@@ -7908,7 +8219,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-152"
+        "03049e66-de12-832f-ac2c-7f70e5751a0d"
       ],
       "files": [
         "mise-tasks/",
@@ -7961,7 +8272,9 @@
       ]
     },
     {
-      "id": "T-154",
+      "id": "45372dc3-88fe-8750-b4b1-1958715025ec",
+      "number": 154,
+      "key_final": true,
       "name": "Tooling: a check task that runs what CI runs",
       "type": "infra",
       "priority": "P1",
@@ -7973,7 +8286,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-153"
+        "278a60f1-688d-8c3d-9460-be06afbe9dc1"
       ],
       "files": [
         "mise.toml",
@@ -8009,7 +8322,9 @@
       ]
     },
     {
-      "id": "T-155",
+      "id": "cb12ea11-ad3b-80aa-b98a-8e21c727ddc4",
+      "number": 155,
+      "key_final": true,
       "name": "Tooling: release scripts as mise tasks",
       "type": "infra",
       "priority": "P2",
@@ -8022,7 +8337,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-153"
+        "278a60f1-688d-8c3d-9460-be06afbe9dc1"
       ],
       "files": [
         "mise-tasks/release/",
@@ -8066,7 +8381,9 @@
       ]
     },
     {
-      "id": "T-156",
+      "id": "b38c65c6-881d-82d5-97fe-17502f222016",
+      "number": 156,
+      "key_final": true,
       "name": "Coverage: move the hook's logic into ASBCore and test asb",
       "type": "refactor",
       "priority": "P2",
@@ -8079,7 +8396,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-147"
+        "325063af-c04f-8df8-86d1-d78d525e6092"
       ],
       "files": [
         "Sources/ASBCore/",
@@ -8121,7 +8438,9 @@
       ]
     },
     {
-      "id": "T-157",
+      "id": "f403762d-0103-808e-8e91-cf25798553d0",
+      "number": 157,
+      "key_final": true,
       "name": "Cleanup: remove the force unwraps in Theme.resolve and CompanionWindow.halo",
       "type": "refactor",
       "priority": "P2",
@@ -8168,7 +8487,9 @@
       ]
     },
     {
-      "id": "T-158",
+      "id": "ceb08f72-0acd-83ee-b69c-f641e5e3f894",
+      "number": 158,
+      "key_final": true,
       "name": "SessionStore: follow a changed state_dir without a restart",
       "type": "bugfix",
       "priority": "P2",
@@ -8213,7 +8534,9 @@
       ]
     },
     {
-      "id": "T-159",
+      "id": "264c326d-4945-8e64-8d2b-c64835952cdf",
+      "number": 159,
+      "key_final": true,
       "name": "Cleanup: name HookInstaller.updateStableCopy for what it does",
       "type": "refactor",
       "priority": "P3",
@@ -8260,7 +8583,9 @@
       ]
     },
     {
-      "id": "T-160",
+      "id": "2f63cb75-0f5c-8a2a-a2d0-1b6818ab6557",
+      "number": 160,
+      "key_final": true,
       "name": "Docs: bring desktop-companion.md's Rig section and status up to date",
       "type": "docs",
       "priority": "P3",
@@ -8305,7 +8630,9 @@
       ]
     },
     {
-      "id": "T-161",
+      "id": "ee2c8ce4-8301-8374-9c6e-237dd6f7444d",
+      "number": 161,
+      "key_final": true,
       "name": "Cleanup: dead code and stale names",
       "type": "refactor",
       "priority": "P3",
@@ -8354,7 +8681,9 @@
       ]
     },
     {
-      "id": "T-162",
+      "id": "68196538-e721-84b4-a348-cb02b2ac43d5",
+      "number": 162,
+      "key_final": true,
       "name": "Tests: the elbow's side and a waiting stretch whose busy part was missed",
       "type": "test",
       "priority": "P3",
@@ -8400,7 +8729,9 @@
       ]
     },
     {
-      "id": "T-163",
+      "id": "9c735660-3e64-8469-a694-a69278d8d5a4",
+      "number": 163,
+      "key_final": true,
       "name": "Cleanup: remove the force unwrap in AboutPanel.projectURL",
       "type": "refactor",
       "priority": "P3",
@@ -8445,7 +8776,9 @@
       ]
     },
     {
-      "id": "T-164",
+      "id": "bc63e4e5-b771-8057-93d3-37665f3de6a4",
+      "number": 164,
+      "key_final": true,
       "name": "Docs: bring the rest of desktop-companion.md up to date",
       "type": "docs",
       "priority": "P3",
@@ -8490,7 +8823,9 @@
       ]
     },
     {
-      "id": "T-165",
+      "id": "80f3a66e-97eb-8d24-a167-b6852c73494f",
+      "number": 165,
+      "key_final": true,
       "name": "Release: v0.3.1",
       "type": "infra",
       "priority": "P1",
@@ -8535,7 +8870,9 @@
       ]
     },
     {
-      "id": "T-166",
+      "id": "31ae445c-6917-8955-877a-2a799160714a",
+      "number": 166,
+      "key_final": true,
       "name": "Fix: a replaced session stays listed as a second row",
       "type": "bugfix",
       "priority": "P1",
@@ -8576,7 +8913,9 @@
       "release": "v0.3.1"
     },
     {
-      "id": "T-167",
+      "id": "e8402f4d-3dec-8ab9-8141-5b0384507788",
+      "number": 167,
+      "key_final": true,
       "name": "Release: v0.3.1",
       "type": "infra",
       "priority": "P1",
@@ -8588,8 +8927,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-155",
-        "T-150"
+        "cb12ea11-ad3b-80aa-b98a-8e21c727ddc4",
+        "10a419c2-f2c6-81e7-9ea2-c156955d7c92"
       ],
       "files": [
         "Sources/ASBCore/Version.swift",
@@ -8659,7 +8998,9 @@
       "completed_by": "claude:d7ddfe3a"
     },
     {
-      "id": "T-168",
+      "id": "7e1496a4-950c-8f0a-8754-a66da2e25eda",
+      "number": 168,
+      "key_final": true,
       "name": "Hook: get asb hook back under its 10 ms budget",
       "type": "bugfix",
       "priority": "P2",
@@ -8705,7 +9046,9 @@
       ]
     },
     {
-      "id": "T-169",
+      "id": "7640e6e3-2d71-874b-8d5a-0ceed7fbcc7b",
+      "number": 169,
+      "key_final": true,
       "name": "Tests: make the herdr gather test reliable under load",
       "type": "test",
       "priority": "P2",
@@ -8749,7 +9092,9 @@
       ]
     },
     {
-      "id": "T-170",
+      "id": "584aef53-0e05-8780-9f4c-6456850d30c0",
+      "number": 170,
+      "key_final": true,
       "name": "Hook: ignore agent-message prompts like task notifications",
       "type": "bugfix",
       "priority": "P2",
@@ -8783,7 +9128,7 @@
         "docs"
       ],
       "related": [
-        "T-151"
+        "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4"
       ],
       "started_at": "2026-11-13T17:29:31Z",
       "started_by": "claude:d7ddfe3a",
@@ -8800,7 +9145,9 @@
       ]
     },
     {
-      "id": "T-171",
+      "id": "0ad66f72-3f3f-8de7-a3dd-21c333a55fda",
+      "number": 171,
+      "key_final": true,
       "name": "Hook: record background shells and scheduled wakeups",
       "type": "feature",
       "priority": "P2",
@@ -8833,7 +9180,7 @@
         "core"
       ],
       "related": [
-        "T-151"
+        "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4"
       ],
       "started_at": "2026-11-13T17:31:23Z",
       "started_by": "claude:d7ddfe3a",
@@ -8850,7 +9197,9 @@
       ]
     },
     {
-      "id": "T-172",
+      "id": "0748a719-6c84-8773-b1ec-402d78be57c8",
+      "number": 172,
+      "key_final": true,
       "name": "Engine: show the background state",
       "type": "feature",
       "priority": "P2",
@@ -8863,7 +9212,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-171"
+        "0ad66f72-3f3f-8de7-a3dd-21c333a55fda"
       ],
       "files": [
         "Sources/ASBCore/Checks.swift",
@@ -8892,7 +9241,7 @@
         "docs"
       ],
       "related": [
-        "T-151"
+        "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4"
       ],
       "started_at": "2026-11-13T17:44:27Z",
       "started_by": "claude:d7ddfe3a",
@@ -8915,7 +9264,9 @@
       "completed_by": "claude:d7ddfe3a"
     },
     {
-      "id": "T-173",
+      "id": "381d44e7-eca4-8af5-bc3a-5145d7335062",
+      "number": 173,
+      "key_final": true,
       "name": "App: show the background state",
       "type": "feature",
       "priority": "P2",
@@ -8928,7 +9279,7 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-172"
+        "0748a719-6c84-8773-b1ec-402d78be57c8"
       ],
       "files": [
         "App/Sources/HelpView.swift",
@@ -8951,7 +9302,7 @@
         "companion"
       ],
       "related": [
-        "T-151"
+        "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4"
       ],
       "started_at": "2026-11-13T18:12:09Z",
       "started_by": "claude:d7ddfe3a",
@@ -8968,7 +9319,9 @@
       ]
     },
     {
-      "id": "T-174",
+      "id": "492c4cf3-68e4-83ca-b6dd-98fc07729f45",
+      "number": 174,
+      "key_final": true,
       "name": "Live check: the background state in the dev build",
       "type": "test",
       "priority": "P2",
@@ -8980,8 +9333,8 @@
       "use_cases": [],
       "status": "done",
       "dependencies": [
-        "T-173",
-        "T-175"
+        "381d44e7-eca4-8af5-bc3a-5145d7335062",
+        "e305dfaa-5ef4-8e42-84e3-65bb226e5d41"
       ],
       "files": [],
       "created_at": "2026-11-13T17:28:19Z",
@@ -8997,7 +9350,7 @@
       "sprint": "Background work",
       "with": "user",
       "related": [
-        "T-151"
+        "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4"
       ],
       "notes": [
         {
@@ -9031,7 +9384,9 @@
       "completed_by": "claude:d7ddfe3a"
     },
     {
-      "id": "T-175",
+      "id": "e305dfaa-5ef4-8e42-84e3-65bb226e5d41",
+      "number": 175,
+      "key_final": true,
       "name": "Fix: drop the background state's process fallback",
       "type": "bugfix",
       "priority": "P1",
@@ -9069,9 +9424,9 @@
         "docs"
       ],
       "related": [
-        "T-151",
-        "T-172",
-        "T-174"
+        "5ee70187-b5ff-8a80-8d7b-1ba5099e6aa4",
+        "0748a719-6c84-8773-b1ec-402d78be57c8",
+        "492c4cf3-68e4-83ca-b6dd-98fc07729f45"
       ],
       "started_at": "2026-11-13T18:35:42Z",
       "started_by": "claude:d7ddfe3a",
@@ -9088,7 +9443,9 @@
       ]
     },
     {
-      "id": "T-176",
+      "id": "c1d7f042-e449-89f6-aa97-4f1d517af003",
+      "number": 176,
+      "key_final": true,
       "name": "Release v0.4.0",
       "type": "infra",
       "priority": "P1",
@@ -9138,7 +9495,9 @@
       "completed_by": "claude:d7ddfe3a"
     },
     {
-      "id": "T-177",
+      "id": "5c139241-3961-8736-af0c-7c93b8446c0a",
+      "number": 177,
+      "key_final": true,
       "name": "Settings: say why updates are off in local builds",
       "type": "polish",
       "priority": "P3",
@@ -9168,7 +9527,9 @@
       "sprint": "Proposals review"
     },
     {
-      "id": "T-178",
+      "id": "b6a278e9-0d95-8423-acb6-c790ba22f8fb",
+      "number": 178,
+      "key_final": true,
       "name": "Fix: a notification is sent again for the same session",
       "type": "bugfix",
       "priority": "P2",
