@@ -9539,7 +9539,7 @@
       "description": "Reported by the user on 0.4.0 (2026-11-16): a notification (waiting or idle, not sure which) is sent repeatedly instead of once. Waiting for the user to capture a repeat.\n\n## How it works\n`NotificationRules` (`App/Sources/NotificationRules.swift`) notifies once per stretch, keyed `kind@since`; a new `since`, or the row leaving the state and coming back, notifies again.\n\n## Suspects (from the code, not confirmed)\n1. C2 (`Sources/ASBCore/Registry.swift`): a registry entry newer than the state file sets `shownSince` to `statusUpdatedAt` even when the status is the same, so each registry rewrite starts a new stretch.\n2. C3 (`Sources/ASBCore/Transcript.swift`): an ended turn is idle since `updatedAt`; any later hook write that keeps the file busy (e.g. a background subagent's tool events) moves `since`.\n3. Self-waking sessions (Monitor events, `/loop` wakeups, `<agent-message>` reports) end each wake-up with a new idle stretch.\n\nRuled out: the status line script starting during a permission prompt (sampled 30 s: no child, `since` stable).\n\n## Capture\nWhen it repeats, note the time and project; run `scratchpad`-style logger of `asb snapshot` shown/since plus state file and registry fields (see the T-178 notes) to see what moved.\n\n## Fix\nA conformance case (or `NotificationRulesTests` case) reproducing it, then the fix in the check responsible.",
       "requirements": [],
       "use_cases": [],
-      "status": "todo",
+      "status": "in_progress",
       "dependencies": [],
       "files": [
         "App/Sources/NotificationRules.swift",
@@ -9547,7 +9547,7 @@
         "Sources/ASBCore/Transcript.swift"
       ],
       "created_at": "2026-11-16T06:25:22Z",
-      "updated_at": "2026-11-16T06:25:27Z",
+      "updated_at": "2026-11-17T22:26:26Z",
       "created_by": "Hakan Serce",
       "updated_by": "claude:d7ddfe3a",
       "with": "user",
@@ -9557,8 +9557,23 @@
           "kind": "note",
           "text": "Capture: every second, log `asb snapshot` rows (project, shown, since) whenever they change, plus each state file’s state/stateSince/updatedAt/backgroundShells/wakeupAt/subagents and each registry entry’s status/statusUpdatedAt (~/.claude/sessions/*.json). The moved field names the check: since = registry time → C2, = updatedAt → C3, a new stateSince → a new turn.",
           "by": "claude:d7ddfe3a"
+        },
+        {
+          "at": "2026-11-17T22:25:19Z",
+          "kind": "note",
+          "text": "Caught 2026-11-18 on agentic-task-manager: main agent waiting (question) with 6 background subagents. A subagent’s Bash child of the claude PID trips C4: row goes busy@<child start> for ~2 s, then back to waiting with the old since. NotificationRules cleared the stretch on the flip and re-notified at once (since + delay already past). Fix: C4 skips while subagents run; and the rules don’t re-notify a kind@since they already notified.",
+          "by": "claude:d7ddfe3a"
         }
-      ]
+      ],
+      "sprint_history": [
+        {
+          "sprint": "Proposals review",
+          "from": "2026-11-17T22:26:23Z"
+        }
+      ],
+      "sprint": "Proposals review",
+      "started_at": "2026-11-17T22:26:26Z",
+      "started_by": "claude:d7ddfe3a"
     }
   ]
 }

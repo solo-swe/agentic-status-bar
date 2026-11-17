@@ -54,6 +54,19 @@ final class NotificationRulesTests: XCTestCase {
         XCTAssertEqual(rules.evaluate(again, now: 40_000, options: defaults).alerts.map(\.sessionId), ["a"])
     }
 
+    func testABriefFlipBackToTheSameStretchIsNotNotifiedAgain() {
+        var rules = NotificationRules()
+        let waiting = snapshot(session("a", .waiting, since: 0, reason: "question"))
+        XCTAssertEqual(rules.evaluate(waiting, now: 20_000, options: defaults).alerts.count, 1)
+        // A check showed it busy for a moment (ASB-178: a subagent's command), then waiting since 0 again.
+        XCTAssertEqual(rules.evaluate(snapshot(session("a", .busy, since: 24_000)), now: 24_000, options: defaults).cleared, ["a"])
+        let back = rules.evaluate(waiting, now: 26_000, options: defaults)
+        XCTAssertEqual(back, .init(), "the same stretch: no new notification")
+        let next = rules.evaluate(snapshot(session("a", .waiting, since: 30_000)), now: 40_000, options: defaults)
+        XCTAssertEqual(next.alerts.map(\.sessionId), ["a"], "a new stretch still notifies")
+        XCTAssertEqual(next.cleared, [], "nothing delivered to withdraw")
+    }
+
     func testWaitingBreaksThroughMutesButIdleDoesNot() {
         var options = defaults
         options.idle = true

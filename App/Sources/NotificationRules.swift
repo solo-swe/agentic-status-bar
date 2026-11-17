@@ -37,24 +37,29 @@ struct NotificationRules {
         var nextDue: Int64?
     }
 
-    /// The stretch each session was notified for: its kind and since when it was in it.
-    private(set) var notified: [String: String] = [:]
+    /// The last stretch each session was notified for: its kind and since when it was in it. Kept
+    /// when the session leaves the state, so a brief flip that comes back to the same stretch
+    /// isn't notified again; dropped when the session is gone.
+    private var notified: [String: String] = [:]
+    /// The sessions whose notification is still delivered.
+    private var delivered: Set<String> = []
 
     mutating func evaluate(_ snapshot: Snapshot, now: Int64, options: Options) -> Outcome {
         var outcome = Outcome()
         var seen: Set<String> = []
         for session in snapshot.sessions {
-            seen.insert(session.sessionId)
+            let id = session.sessionId
+            seen.insert(id)
             let kind = Self.kind(session, options: options)
             let stretch = kind.map { "\($0.rawValue)@\(session.since)" }
-            if let old = notified[session.sessionId], old != stretch {
-                notified[session.sessionId] = nil
-                outcome.cleared.append(session.sessionId)
+            if notified[id] != stretch, delivered.remove(id) != nil {
+                outcome.cleared.append(id)
             }
-            guard let kind, let stretch, notified[session.sessionId] == nil else { continue }
+            guard let kind, let stretch, notified[id] != stretch else { continue }
             let due = session.since + options.delay
             if now >= due {
-                notified[session.sessionId] = stretch
+                notified[id] = stretch
+                delivered.insert(id)
                 outcome.alerts.append(Self.alert(session, kind: kind))
             } else {
                 outcome.nextDue = min(outcome.nextDue ?? due, due)
@@ -62,7 +67,7 @@ struct NotificationRules {
         }
         for id in notified.keys where !seen.contains(id) {
             notified[id] = nil
-            outcome.cleared.append(id)
+            if delivered.remove(id) != nil { outcome.cleared.append(id) }
         }
         outcome.cleared.sort()
         return outcome
