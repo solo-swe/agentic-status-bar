@@ -33,7 +33,10 @@ The hook must stay under 10 ms median (`mise run bench`), print nothing and alwa
 2. Find herdr (`Herdr.find` in `Sources/ASBCore/Inputs.swift`: `ASB_HERDR` when set, used by tests; else
    `/opt/homebrew/bin`, `/usr/local/bin`, then `PATH`).
 3. Run `herdr agent focus <pane>` with a 2 s timeout. On failure, stop.
-4. Read `termBundleId` (letters, digits, `.-`) and run `open -b <bundle>` to raise the terminal app.
+4. Raise the terminal app: `open -a <app>` for the app a `herdr` process runs under (`Actions.appHostingHerdr`:
+   from each `herdr` process, the first parent whose executable is inside an `.app`; the most recently started
+   one that has one). Without one, read `termBundleId` (letters, digits, `.-`) and run `open -b <bundle>`. A
+   session Claude Code's daemon started (a `claude bg-spare`) has no `__CFBundleIdentifier` (ASB-179).
 
 The app runs the same code in-process (`App/Sources/SessionStore.swift` › `perform`), off the main thread. The CLI
 runs it through `asb action focus <id>` (`Sources/asb/Action.swift`).
@@ -57,8 +60,8 @@ integrations plug in beside herdr; future-architecture.md names a `SessionFocuse
 ### Tests
 
 - `tests/ASBCoreTests/ActionsTests.swift`: a `FakeRunner` records commands; `ASB_HERDR=/usr/bin/true` stands in
-  for herdr. Cases: herdr then `open -b`; herdr fails → nothing else; no bundle → no raise; unsafe pane or bundle
-  values and a missing herdr → nothing.
+  for herdr. Cases: herdr then `open -b`; the app herdr runs in wins over the bundle ID; herdr fails → nothing
+  else; no bundle → no raise; unsafe pane or bundle values and a missing herdr → nothing.
 - `tests/ASBCoreTests/HookMetadataTests.swift`: `HERDR_PANE_ID` and `__CFBundleIdentifier` from the environment.
 - `tests/ASBCoreTests/MenuModelTests.swift`: only sessions with a pane and herdr installed are focusable.
 
@@ -67,7 +70,8 @@ integrations plug in beside herdr; future-architecture.md names a `SessionFocuse
 - **Stale outer app.** A multiplexer's panes inherit the environment of its *server*, which keeps the environment
   of whatever terminal started it. A herdr or tmux server started in Ghostty and later attached from iTerm2 still
   hands `__CFBundleIdentifier=com.mitchellh.ghostty` to new panes, so `open -b` raises the wrong app. (Expected from
-  how servers pass on their environment; not reproduced yet.)
+  how servers pass on their environment; not reproduced yet.) For herdr, focus now raises the app herdr's client
+  runs in first (ASB-179); with several clients in different terminals it picks the newest herdr process.
 - **One integration, hard-coded.** Focus, the `focusable` rule and the help text all assume herdr.
 - **`CommandRunner` returns only a Bool.** Several targets need to read a command's output first (`tmux
   list-clients`, `zellij action list-clients`). `Herdr.run` captures output, but only for herdr.

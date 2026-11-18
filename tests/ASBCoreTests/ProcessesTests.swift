@@ -84,6 +84,15 @@ import Testing
     #expect(inspector.arguments(getpid())?.isEmpty == false)
     #expect(inspector.processes().contains { $0.pid == getpid() })
     #expect(inspector.process(-1) == nil)
+    #expect(inspector.executablePath(getpid()) == Bundle.main.executablePath.map { URL(fileURLWithPath: $0).resolvingSymlinksInPath().path })
+    #expect(inspector.executablePath(-1) == nil)
+}
+
+@Test func fakeInspectorsGiveAPathOnlyForAPathComm() {
+    let fake = FakeProcessInspector([ProcessRecord(pid: 1, ppid: 0, start: 0, comm: "/bin/zsh"),
+                                     ProcessRecord(pid: 2, ppid: 1, start: 0, comm: "herdr")])
+    #expect(fake.executablePath(1) == "/bin/zsh")
+    #expect(fake.executablePath(2) == nil)
 }
 
 @Test func darwinStartTimeMatchesPs() throws {

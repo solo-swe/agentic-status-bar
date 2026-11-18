@@ -58,6 +58,8 @@ public struct Actions {
     public var runner: CommandRunner
     public var now: () -> Int64
     public var timeZone: TimeZone
+    /// The process table focus reads to find the app hosting herdr.
+    public var processes: any ProcessInspector
     /// Seconds each focus step may take before it is abandoned.
     public var focusTimeout: TimeInterval = 2
 
@@ -70,6 +72,7 @@ public struct Actions {
         self.runner = runner
         self.now = now
         self.timeZone = timeZone
+        processes = ProcessInspectors.fromEnvironment(environment)
     }
 
     /// The config keys the menu's checkmark items toggle.
@@ -139,15 +142,49 @@ public struct Actions {
         runner.run("pbcopy", [], input: Data(value.utf8), timeout: nil)
     }
 
-    /// Brings the session's herdr pane to the front, then raises the terminal hosting herdr. Fails
-    /// safe: on any error nothing else happens; it never launches apps or opens windows.
+    /// Brings the session's herdr pane to the front, then raises the terminal hosting herdr: the
+    /// app herdr runs in, else the session's `termBundleId`. Fails safe: on any error nothing else
+    /// happens; it never launches apps or opens windows.
     func focus(_ id: String) {
         guard let pane = field(id, { $0.herdrPane }), Self.onlyContains(pane, extra: ":_-"),
               let herdr = Herdr.find(environment: environment),
               runner.run(herdr, ["agent", "focus", pane], input: nil, timeout: focusTimeout)
         else { return }
-        guard let bundle = field(id, { $0.termBundleId }), Self.onlyContains(bundle, extra: ".-") else { return }
-        runner.run("open", ["-b", bundle], input: nil, timeout: focusTimeout)
+        if let app = Self.appHostingHerdr(processes) {
+            runner.run("open", ["-a", app], input: nil, timeout: focusTimeout)
+        } else if let bundle = field(id, { $0.termBundleId }), Self.onlyContains(bundle, extra: ".-") {
+            runner.run("open", ["-b", bundle], input: nil, timeout: focusTimeout)
+        }
+    }
+
+    /// The `.app` herdr runs in: the first parent of a `herdr` process whose executable is inside an
+    /// app bundle, for the most recently started `herdr` that has one. A session's own
+    /// `__CFBundleIdentifier` can be missing (Claude Code's daemon started it) or stale (herdr's
+    /// server keeps the terminal it was started from); herdr's client is in the terminal showing it.
+    static func appHostingHerdr(_ inspector: any ProcessInspector) -> String? {
+        let all = inspector.processes()
+        let byPid = Dictionary(all.map { ($0.pid, $0) }) { first, _ in first }
+        return all.filter { ($0.comm as NSString).lastPathComponent == "herdr" }
+            .sorted { $0.start > $1.start }
+            .lazy.compactMap { appAbove($0, byPid: byPid, inspector: inspector) }.first
+    }
+
+    private static func appAbove(
+        _ process: ProcessRecord, byPid: [Int32: ProcessRecord], inspector: any ProcessInspector
+    ) -> String? {
+        var parent = byPid[process.ppid]
+        for _ in 0..<16 {
+            guard let current = parent, current.pid > 1 else { return nil }
+            if let app = inspector.executablePath(current.pid).flatMap(appBundle) { return app }
+            parent = byPid[current.ppid]
+        }
+        return nil
+    }
+
+    /// The outermost app bundle an executable is in: `/Applications/Ghostty.app` for
+    /// `/Applications/Ghostty.app/Contents/MacOS/ghostty`; nil outside one.
+    static func appBundle(_ executable: String) -> String? {
+        executable.range(of: ".app/Contents/").map { String(executable[..<$0.lowerBound]) + ".app" }
     }
 
     static func onlyContains(_ text: String, extra: String) -> Bool {

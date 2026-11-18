@@ -464,7 +464,7 @@
     "key_history": [
       "T"
     ],
-    "next_number": 179
+    "next_number": 180
   },
   "tasks": [
     {
@@ -9539,7 +9539,7 @@
       "description": "Reported by the user on 0.4.0 (2026-11-16): a notification (waiting or idle, not sure which) is sent repeatedly instead of once. Waiting for the user to capture a repeat.\n\n## How it works\n`NotificationRules` (`App/Sources/NotificationRules.swift`) notifies once per stretch, keyed `kind@since`; a new `since`, or the row leaving the state and coming back, notifies again.\n\n## Suspects (from the code, not confirmed)\n1. C2 (`Sources/ASBCore/Registry.swift`): a registry entry newer than the state file sets `shownSince` to `statusUpdatedAt` even when the status is the same, so each registry rewrite starts a new stretch.\n2. C3 (`Sources/ASBCore/Transcript.swift`): an ended turn is idle since `updatedAt`; any later hook write that keeps the file busy (e.g. a background subagent's tool events) moves `since`.\n3. Self-waking sessions (Monitor events, `/loop` wakeups, `<agent-message>` reports) end each wake-up with a new idle stretch.\n\nRuled out: the status line script starting during a permission prompt (sampled 30 s: no child, `since` stable).\n\n## Capture\nWhen it repeats, note the time and project; run `scratchpad`-style logger of `asb snapshot` shown/since plus state file and registry fields (see the T-178 notes) to see what moved.\n\n## Fix\nA conformance case (or `NotificationRulesTests` case) reproducing it, then the fix in the check responsible.",
       "requirements": [],
       "use_cases": [],
-      "status": "in_progress",
+      "status": "done",
       "dependencies": [],
       "files": [
         "App/Sources/NotificationRules.swift",
@@ -9547,7 +9547,7 @@
         "Sources/ASBCore/Transcript.swift"
       ],
       "created_at": "2026-11-16T06:25:22Z",
-      "updated_at": "2026-11-17T22:26:26Z",
+      "updated_at": "2026-11-17T22:40:40Z",
       "created_by": "Hakan Serce",
       "updated_by": "claude:d7ddfe3a",
       "with": "user",
@@ -9563,6 +9563,12 @@
           "kind": "note",
           "text": "Caught 2026-11-18 on agentic-task-manager: main agent waiting (question) with 6 background subagents. A subagent’s Bash child of the claude PID trips C4: row goes busy@<child start> for ~2 s, then back to waiting with the old since. NotificationRules cleared the stretch on the flip and re-notified at once (since + delay already past). Fix: C4 skips while subagents run; and the rules don’t re-notify a kind@since they already notified.",
           "by": "claude:d7ddfe3a"
+        },
+        {
+          "at": "2026-11-17T22:40:40Z",
+          "kind": "outcome",
+          "text": "C4 is off while subagents run (their tools are children of the claude PID); NotificationRules keeps the last notified kind@since, so a brief flip back to the same stretch isn’t notified again. Conformance case c4-main-waiting-subagents-children, PRD C4 note, a rules test. Live check in the release build still to do.",
+          "by": "claude:d7ddfe3a"
         }
       ],
       "sprint_history": [
@@ -9573,6 +9579,49 @@
       ],
       "sprint": "Proposals review",
       "started_at": "2026-11-17T22:26:26Z",
+      "started_by": "claude:d7ddfe3a",
+      "commit": "bf5cfec0765b6eb163353d97ba1d7b0c0633da44",
+      "completed_at": "2026-11-17T22:40:40Z",
+      "completed_by": "claude:d7ddfe3a"
+    },
+    {
+      "id": "01a1ed4c-ae0c-751c-baa3-9930fd10b2a8",
+      "name": "Fix: clicking a row doesn't raise the terminal for a session without a bundle ID",
+      "type": "bugfix",
+      "priority": "P1",
+      "labels": [
+        "focus"
+      ],
+      "description": "Reported by the user on 2026-11-18: clicking a row focuses the herdr pane but doesn't bring the terminal to the front when another app is in front (it looks fine when herdr switches tabs).\n\n## Cause\n`Actions.focus` runs `herdr agent focus <pane>`, then `open -b <termBundleId>`. A session that Claude Code's daemon started (a `claude bg-spare` under `claude bg-pty-host`, parent launchd) has `HERDR_PANE_ID` but no `__CFBundleIdentifier`, so no `termBundleId` and no raise.\n\n## Fix (agreed with the user)\nRaise the app hosting herdr's client: from each `herdr` process, walk up the parents to the first whose executable is inside an `.app` bundle (`…/X.app/Contents/MacOS/…`); use the most recently started one that has one, and `open` that `.app`. Fall back to `termBundleId` when none is found. This also covers the stale outer app in `doc/design/focus-targets.md` › Weak spots.\n\n- `ProcessInspector` gains the executable path of a process (`proc_pidpath` on macOS; fakes use `comm` when it is a path).\n- Tests in `ActionsTests`; update the PRD's click step and the focus-targets doc.",
+      "requirements": [],
+      "use_cases": [],
+      "status": "in_progress",
+      "dependencies": [],
+      "files": [
+        "Sources/ASBCore/Actions.swift",
+        "Sources/ASBCore/Processes.swift",
+        "Sources/ASBCore/ProcessesDarwin.swift",
+        "tests/ASBCoreTests/ActionsTests.swift",
+        "doc/PRD.md",
+        "doc/design/focus-targets.md"
+      ],
+      "created_at": "2026-11-18T06:16:27Z",
+      "updated_at": "2026-11-18T06:16:31Z",
+      "created_by": "Hakan Serce",
+      "updated_by": "claude:d7ddfe3a",
+      "sprint_history": [
+        {
+          "sprint": "Proposals review",
+          "from": "2026-11-18T06:16:27Z"
+        }
+      ],
+      "sprint": "Proposals review",
+      "related": [
+        "85a6821a-379a-83eb-857f-9b735ff6f31c"
+      ],
+      "number": 179,
+      "key_final": false,
+      "started_at": "2026-11-18T06:16:31Z",
       "started_by": "claude:d7ddfe3a"
     }
   ]

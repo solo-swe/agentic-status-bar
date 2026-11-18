@@ -50,6 +50,13 @@ public struct DarwinProcessInspector: ProcessInspector {
         return args.isEmpty ? nil : args.joined(separator: " ")
     }
 
+    public func executablePath(_ pid: Int32) -> String? {
+        var buffer = [CChar](repeating: 0, count: 4 * Int(MAXPATHLEN))
+        let length = proc_pidpath(pid, &buffer, UInt32(buffer.count))
+        guard length > 0 else { return nil }
+        return buffer.withUnsafeBytes { cString(UnsafeRawBufferPointer(rebasing: $0.prefix(Int(length)))) }
+    }
+
     private func cString(_ bytes: UnsafeRawBufferPointer) -> String {
         let end = bytes.firstIndex(of: 0) ?? bytes.count
         return String(decoding: bytes[..<end], as: UTF8.self)

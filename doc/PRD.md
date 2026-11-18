@@ -207,8 +207,11 @@ flowchart LR
 
 1. A row is clickable only when `herdrPane` was recorded at `SessionStart` (from `HERDR_PANE_ID`) and `herdr` is
    installed.
-2. Click → `herdr agent focus <pane>`, then `open -b <termBundleId>` to raise the terminal hosting herdr
-   (`termBundleId` comes from `__CFBundleIdentifier` at `SessionStart`).
+2. Click → `herdr agent focus <pane>`, then raise the terminal hosting herdr: `open -a <app>` for the app bundle
+   that a `herdr` process runs under (the first parent whose executable is in an `.app`). If none is found, it
+   falls back to `open -b <termBundleId>` (`termBundleId` comes from `__CFBundleIdentifier` at `SessionStart`).
+   The session's own `termBundleId` is missing for a session Claude Code's daemon started, and stale when herdr's
+   server was started from another terminal.
 3. Fail-safe rules: every step has a short timeout and swallows errors; if the pane no longer exists or `herdr`
    fails, nothing else happens. The app never launches herdr, opens a new window, or brings an unrelated app to the
    front.

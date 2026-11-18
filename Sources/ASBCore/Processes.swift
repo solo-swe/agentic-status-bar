@@ -9,9 +9,12 @@ public protocol ProcessInspector: Sendable {
     func process(_ pid: Int32) -> ProcessRecord?
     /// A process's full command line, or nil when it can't be read.
     func arguments(_ pid: Int32) -> String?
+    /// The path of a process's executable, or nil when it can't be read.
+    func executablePath(_ pid: Int32) -> String?
 }
 
-/// A process table given in code, for tests. Like the real one, only `arguments(_:)` returns `args`.
+/// A process table given in code, for tests. Like the real one, only `arguments(_:)` returns `args`;
+/// a `comm` that is a path (starts with `/`) is the executable's path.
 public struct FakeProcessInspector: ProcessInspector {
     public var records: [ProcessRecord]
 
@@ -29,6 +32,10 @@ public struct FakeProcessInspector: ProcessInspector {
 
     public func arguments(_ pid: Int32) -> String? {
         records.first { $0.pid == pid }?.args
+    }
+
+    public func executablePath(_ pid: Int32) -> String? {
+        records.first { $0.pid == pid && $0.comm.hasPrefix("/") }?.comm
     }
 }
 
@@ -50,6 +57,7 @@ public struct TableProcessInspector: ProcessInspector {
     public func processes() -> [ProcessRecord] { FakeProcessInspector(records).processes() }
     public func process(_ pid: Int32) -> ProcessRecord? { FakeProcessInspector(records).process(pid) }
     public func arguments(_ pid: Int32) -> String? { FakeProcessInspector(records).arguments(pid) }
+    public func executablePath(_ pid: Int32) -> String? { FakeProcessInspector(records).executablePath(pid) }
 }
 
 /// Chooses the process table to read.

@@ -33,6 +33,8 @@ private struct Fixture {
         self.herdr = herdr
     }
     let herdr: String?
+    /// The process table focus reads; empty unless a test sets it.
+    var processes: [ProcessRecord] = []
 
     func addState(_ id: String, _ fields: String) throws {
         try Data(#"{"v":1,"sessionId":"\#(id)",\#(fields)}"#.utf8).write(to: stateDir.appendingPathComponent("\(id).json"))
@@ -40,9 +42,10 @@ private struct Fixture {
 
     func perform(_ name: String, _ args: String...) {
         let env = ["ASB_HERDR": herdr ?? home.appendingPathComponent("no-herdr").path]
-        Actions(paths: Paths.from(environment: env, home: home.path), environment: env, runner: runner,
-                now: { now }, timeZone: TimeZone(identifier: "America/Los_Angeles")!)
-            .perform(name, args)
+        var actions = Actions(paths: Paths.from(environment: env, home: home.path), environment: env, runner: runner,
+                              now: { now }, timeZone: TimeZone(identifier: "America/Los_Angeles")!)
+        actions.processes = FakeProcessInspector(processes)
+        actions.perform(name, args)
     }
 
     func config() -> String { (try? String(contentsOfFile: configFile, encoding: .utf8)) ?? "" }
@@ -117,6 +120,50 @@ private struct Fixture {
     try f.addState("s1", #""state":"idle","herdrPane":"w2:p1""#)
     f.perform("focus", "s1")
     #expect(f.runner.calls.map(\.command) == ["/usr/bin/true"])
+}
+
+/// herdr in Ghostty, as `ps` shows it: Ghostty → login → zsh → the herdr client → its server.
+private let herdrInGhostty = [
+    ProcessRecord(pid: 662, ppid: 1, start: 100, comm: "/Applications/Ghostty.app/Contents/MacOS/ghostty"),
+    ProcessRecord(pid: 724, ppid: 662, start: 200, comm: "/usr/bin/login"),
+    ProcessRecord(pid: 728, ppid: 724, start: 200, comm: "/bin/zsh"),
+    ProcessRecord(pid: 2264, ppid: 728, start: 300, comm: "herdr"),
+    ProcessRecord(pid: 2265, ppid: 2264, start: 301, comm: "/opt/homebrew/bin/herdr"),
+]
+
+@Test func focusRaisesTheAppHerdrRunsInOverTheSessionsBundleId() throws {
+    var f = try Fixture(herdr: "/usr/bin/true")
+    f.processes = herdrInGhostty
+    // A stale bundle ID (herdr's server started from another terminal) and none at all (ASB-179:
+    // a session Claude Code's daemon started): both raise Ghostty.
+    try f.addState("s1", #""state":"idle","herdrPane":"w2:p1","termBundleId":"com.googlecode.iterm2""#)
+    try f.addState("s2", #""state":"idle","herdrPane":"w8:p1""#)
+    f.perform("focus", "s1")
+    f.perform("focus", "s2")
+    #expect(f.runner.calls == [.init(command: "/usr/bin/true", arguments: ["agent", "focus", "w2:p1"]),
+                               .init(command: "open", arguments: ["-a", "/Applications/Ghostty.app"]),
+                               .init(command: "/usr/bin/true", arguments: ["agent", "focus", "w8:p1"]),
+                               .init(command: "open", arguments: ["-a", "/Applications/Ghostty.app"])])
+}
+
+@Test func theNewestHerdrInAnAppWinsAndADetachedOneIsSkipped() {
+    let processes = herdrInGhostty + [
+        ProcessRecord(pid: 900, ppid: 1, start: 50, comm: "/Applications/iTerm.app/Contents/MacOS/iTerm2"),
+        ProcessRecord(pid: 901, ppid: 900, start: 250, comm: "/bin/zsh"),
+        ProcessRecord(pid: 902, ppid: 901, start: 250, comm: "herdr"),
+        ProcessRecord(pid: 950, ppid: 1, start: 400, comm: "herdr"),
+    ]
+    #expect(Actions.appHostingHerdr(FakeProcessInspector(processes)) == "/Applications/Ghostty.app")
+    #expect(Actions.appHostingHerdr(FakeProcessInspector(Array(processes.dropFirst(5)))) == "/Applications/iTerm.app")
+    #expect(Actions.appHostingHerdr(FakeProcessInspector([processes[8]])) == nil)
+}
+
+@Test func anAppBundleIsTheOutermostOne() {
+    #expect(Actions.appBundle("/Applications/Ghostty.app/Contents/MacOS/ghostty") == "/Applications/Ghostty.app")
+    #expect(Actions.appBundle(
+        "/Applications/Visual Studio Code.app/Contents/Frameworks/Code Helper.app/Contents/MacOS/Code Helper")
+        == "/Applications/Visual Studio Code.app")
+    #expect(Actions.appBundle("/usr/bin/login") == nil)
 }
 
 @Test func focusIgnoresUnsafePaneAndBundleValuesAndMissingHerdr() throws {
