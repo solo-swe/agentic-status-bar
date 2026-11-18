@@ -6113,7 +6113,13 @@
       "components": [
         "docs"
       ],
-      "sprint": "Proposals review"
+      "sprint": "Proposals review",
+      "code_reviews": [
+        {
+          "id": "01a1edae-725d-746b-8062-13f768adee8c",
+          "ref": "CR-1"
+        }
+      ]
     },
     {
       "id": "85a6821a-379a-83eb-857f-9b735ff6f31c",
@@ -6168,7 +6174,13 @@
       "components": [
         "docs"
       ],
-      "sprint": "Proposals review"
+      "sprint": "Proposals review",
+      "code_reviews": [
+        {
+          "id": "01a1edae-79f1-743d-8e0c-fe43433fa44c",
+          "ref": "CR-2"
+        }
+      ]
     },
     {
       "id": "320398fe-6b21-8d25-9f89-74226fda5032",
@@ -9507,7 +9519,7 @@
       "description": "In a local build (no `SUPublicEDKey`, see `Updater.canUpdate` in `App/Sources/Updater.swift`) Sparkle never starts, so **Check for Updates** (Settings and the app menu) is greyed out and the \"Check for updates automatically\" toggle does nothing, with no explanation. Seen after the v0.4.0 release, when the user had the dev build running.\n\n## Change\n- Expose whether this build can update (e.g. `Updater.isEnabled`) separately from `canCheck` (a check running).\n- When it can't, Settings shows a short secondary line such as \"Updates are off in local builds\" and disables the toggle; the menu item stays disabled.\n\n## Tests\nAn app test for the view model / `Updater` flag with and without a key.",
       "requirements": [],
       "use_cases": [],
-      "status": "in_progress",
+      "status": "done",
       "dependencies": [],
       "files": [
         "App/Sources/Updater.swift",
@@ -9515,7 +9527,7 @@
         "App/Tests"
       ],
       "created_at": "2026-11-14T14:24:07Z",
-      "updated_at": "2026-11-18T07:02:12Z",
+      "updated_at": "2026-11-18T07:04:01Z",
       "created_by": "Hakan Serce",
       "updated_by": "claude:d7ddfe3a",
       "sprint_history": [
@@ -9526,7 +9538,18 @@
       ],
       "sprint": "Proposals review",
       "started_at": "2026-11-18T07:02:12Z",
-      "started_by": "claude:d7ddfe3a"
+      "started_by": "claude:d7ddfe3a",
+      "commit": "3bd30ebe1b32d807e91cae83d03ece4c4ed1ff92",
+      "completed_at": "2026-11-18T07:04:01Z",
+      "completed_by": "claude:d7ddfe3a",
+      "notes": [
+        {
+          "at": "2026-11-18T07:04:01Z",
+          "kind": "outcome",
+          "text": "Updater.isEnabled (canUpdate at init); canCheck is false without it. Settings disables the auto-check toggle and shows “Updates are off in local builds. Install a release to get updates.”; the app menu’s Check for Updates… is validated against canCheck (it was always enabled before). App tests for the note and the test host’s updater.",
+          "by": "claude:d7ddfe3a"
+        }
+      ]
     },
     {
       "id": "b6a278e9-0d95-8423-acb6-c790ba22f8fb",
