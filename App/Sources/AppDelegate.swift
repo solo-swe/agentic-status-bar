@@ -2,7 +2,7 @@ import AppKit
 import ASBCore
 
 @MainActor
-final class AppDelegate: NSObject, NSApplicationDelegate, MainMenuActions {
+final class AppDelegate: NSObject, NSApplicationDelegate, MainMenuActions, NSMenuItemValidation {
     private let store = SessionStore()
     private let hooks = HookInstaller()
     private lazy var login = LoginItem()
@@ -50,6 +50,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, MainMenuActions {
     func showSessions(_ sender: Any?) { statusItem?.showPopover() }
     func checkForUpdates(_ sender: Any?) { updater.checkForUpdates() }
     func openHelpWindow(_ sender: Any?) { help.show() }
+
+    /// Check for Updates… is greyed out in builds that don't update, and while a check runs.
+    func validateMenuItem(_ item: NSMenuItem) -> Bool {
+        item.action == #selector(checkForUpdates(_:)) ? updater.canCheck : true
+    }
 
     /// Clicking the Dock icon (shown while a window is open) brings Settings back if no window is visible.
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows: Bool) -> Bool {

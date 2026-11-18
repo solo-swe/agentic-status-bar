@@ -11,6 +11,17 @@ final class UpdaterTests: XCTestCase {
         XCTAssertFalse(Updater.canUpdate(["SUPublicEDKey": "abc="], environment: [:]))
     }
 
+    func testSettingsSayWhyUpdatesAreOffOnlyWhenTheyAre() {
+        XCTAssertEqual(Updater.disabledNote(isEnabled: false), "Updates are off in local builds. Install a release to get updates.")
+        XCTAssertNil(Updater.disabledNote(isEnabled: true))
+    }
+
+    func testTheTestHostsUpdaterIsOffAndCantCheck() {
+        let updater = Updater()
+        XCTAssertFalse(updater.isEnabled)
+        XCTAssertFalse(updater.canCheck)
+    }
+
     func testUnitTestsNeverUpdate() {
         XCTAssertFalse(Updater.canUpdate(release, environment: ["XCTestConfigurationFilePath": "/x"]))
     }

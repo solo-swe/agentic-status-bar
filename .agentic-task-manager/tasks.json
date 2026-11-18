@@ -9507,7 +9507,7 @@
       "description": "In a local build (no `SUPublicEDKey`, see `Updater.canUpdate` in `App/Sources/Updater.swift`) Sparkle never starts, so **Check for Updates** (Settings and the app menu) is greyed out and the \"Check for updates automatically\" toggle does nothing, with no explanation. Seen after the v0.4.0 release, when the user had the dev build running.\n\n## Change\n- Expose whether this build can update (e.g. `Updater.isEnabled`) separately from `canCheck` (a check running).\n- When it can't, Settings shows a short secondary line such as \"Updates are off in local builds\" and disables the toggle; the menu item stays disabled.\n\n## Tests\nAn app test for the view model / `Updater` flag with and without a key.",
       "requirements": [],
       "use_cases": [],
-      "status": "todo",
+      "status": "in_progress",
       "dependencies": [],
       "files": [
         "App/Sources/Updater.swift",
@@ -9515,7 +9515,7 @@
         "App/Tests"
       ],
       "created_at": "2026-11-14T14:24:07Z",
-      "updated_at": "2026-11-14T14:31:57Z",
+      "updated_at": "2026-11-18T07:02:12Z",
       "created_by": "Hakan Serce",
       "updated_by": "claude:d7ddfe3a",
       "sprint_history": [
@@ -9524,7 +9524,9 @@
           "from": "2026-11-14T14:31:57Z"
         }
       ],
-      "sprint": "Proposals review"
+      "sprint": "Proposals review",
+      "started_at": "2026-11-18T07:02:12Z",
+      "started_by": "claude:d7ddfe3a"
     },
     {
       "id": "b6a278e9-0d95-8423-acb6-c790ba22f8fb",
@@ -9595,7 +9597,7 @@
       "description": "Reported by the user on 2026-11-18: clicking a row focuses the herdr pane but doesn't bring the terminal to the front when another app is in front (it looks fine when herdr switches tabs).\n\n## Cause\n`Actions.focus` runs `herdr agent focus <pane>`, then `open -b <termBundleId>`. A session that Claude Code's daemon started (a `claude bg-spare` under `claude bg-pty-host`, parent launchd) has `HERDR_PANE_ID` but no `__CFBundleIdentifier`, so no `termBundleId` and no raise.\n\n## Fix (agreed with the user)\nRaise the app hosting herdr's client: from each `herdr` process, walk up the parents to the first whose executable is inside an `.app` bundle (`…/X.app/Contents/MacOS/…`); use the most recently started one that has one, and `open` that `.app`. Fall back to `termBundleId` when none is found. This also covers the stale outer app in `doc/design/focus-targets.md` › Weak spots.\n\n- `ProcessInspector` gains the executable path of a process (`proc_pidpath` on macOS; fakes use `comm` when it is a path).\n- Tests in `ActionsTests`; update the PRD's click step and the focus-targets doc.",
       "requirements": [],
       "use_cases": [],
-      "status": "in_progress",
+      "status": "done",
       "dependencies": [],
       "files": [
         "Sources/ASBCore/Actions.swift",
@@ -9606,7 +9608,7 @@
         "doc/design/focus-targets.md"
       ],
       "created_at": "2026-11-18T06:16:27Z",
-      "updated_at": "2026-11-18T06:16:31Z",
+      "updated_at": "2026-11-18T06:19:09Z",
       "created_by": "Hakan Serce",
       "updated_by": "claude:d7ddfe3a",
       "sprint_history": [
@@ -9622,7 +9624,18 @@
       "number": 179,
       "key_final": false,
       "started_at": "2026-11-18T06:16:31Z",
-      "started_by": "claude:d7ddfe3a"
+      "started_by": "claude:d7ddfe3a",
+      "commit": "e3aa81fb3a8bc731c26c5b2d7c3fc4440ea98484",
+      "completed_at": "2026-11-18T06:19:09Z",
+      "completed_by": "claude:d7ddfe3a",
+      "notes": [
+        {
+          "at": "2026-11-18T06:19:09Z",
+          "kind": "outcome",
+          "text": "Focus raises the app a herdr process runs under (first parent with an executable in an .app, newest herdr first) with open -a, falling back to termBundleId. ProcessInspector gained executablePath (proc_pidpath). Tests in ActionsTests and ProcessesTests; PRD and focus-targets updated. Live check in the dev build still to do.",
+          "by": "claude:d7ddfe3a"
+        }
+      ]
     }
   ]
 }

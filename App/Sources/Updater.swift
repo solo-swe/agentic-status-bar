@@ -5,11 +5,18 @@ import Sparkle
 @MainActor
 final class Updater {
     private let controller: SPUStandardUpdaterController
+    /// Whether this build updates at all (`canUpdate`); false in local builds, so Sparkle never starts.
+    let isEnabled: Bool
 
     init(bundle: Bundle = .main) {
+        isEnabled = Self.canUpdate(bundle.infoDictionary ?? [:])
         controller = SPUStandardUpdaterController(
-            startingUpdater: Self.canUpdate(bundle.infoDictionary ?? [:]), updaterDelegate: nil,
-            userDriverDelegate: nil)
+            startingUpdater: isEnabled, updaterDelegate: nil, userDriverDelegate: nil)
+    }
+
+    /// The line Settings shows under the update controls; nil when the build updates.
+    static func disabledNote(isEnabled: Bool) -> String? {
+        isEnabled ? nil : "Updates are off in local builds. Install a release to get updates."
     }
 
     /// Whether this build can update itself: it needs the feed and the public key that release builds carry.
@@ -21,8 +28,8 @@ final class Updater {
         return !key.isEmpty && !feed.isEmpty
     }
 
-    /// False in builds without a key (local builds) and while a check is running.
-    var canCheck: Bool { controller.updater.canCheckForUpdates }
+    /// False in builds that don't update (`isEnabled`) and while a check is running.
+    var canCheck: Bool { isEnabled && controller.updater.canCheckForUpdates }
 
     var automaticallyChecks: Bool {
         get { controller.updater.automaticallyChecksForUpdates }

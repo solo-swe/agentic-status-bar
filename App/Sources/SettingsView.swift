@@ -80,6 +80,13 @@ struct GeneralSettings: View {
                 Toggle("Check for updates automatically", isOn: Binding(
                     get: { autoUpdate },
                     set: { autoUpdate = $0; updater.automaticallyChecks = $0 }))
+                    .disabled(!updater.isEnabled)
+            } footer: {
+                if let note = Updater.disabledNote(isEnabled: updater.isEnabled) {
+                    Text(note)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
             }
             .onAppear { autoUpdate = updater.automaticallyChecks }
             Section {
